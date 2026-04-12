@@ -22,8 +22,8 @@ if [[ -z "$RELEASE" ]]; then
   exit 1
 fi
 
-# wipe and recreate charts/
-rm -rf charts
+# wipe and recreate kubevirt charts only (preserve cdi-* charts)
+rm -rf charts/kubevirt-operator charts/kubevirt-cr
 mkdir -p charts
 
 # iterate over yaml assets only

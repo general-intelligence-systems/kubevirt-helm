@@ -22,17 +22,26 @@ if [[ -z "$RELEASE" ]]; then
   exit 1
 fi
 
-# wipe and recreate kubevirt charts only (preserve cdi-* charts)
-rm -rf charts/kubevirt-operator charts/kubevirt-cr
-mkdir -p charts
-
 # iterate over yaml assets only
 ASSETS=$(echo "$RELEASE" | jq -c '.assets[] | select(.name == "kubevirt-operator.yaml" or .name == "kubevirt-cr.yaml")')
 
+# bail out before touching the tree: a half-built charts/ would otherwise be
+# picked up by the next build's `git add charts/` and committed as a deletion
 if [[ -z "$ASSETS" ]]; then
   echo "Error: no operator/cr assets found for ${VERSION}" >&2
   exit 1
 fi
+
+# likewise if a download fails partway through
+restore() {
+  git checkout --quiet -- charts/ 2> /dev/null || true
+  git clean -qfd charts/ 2> /dev/null || true
+}
+trap 'restore' ERR
+
+# wipe and recreate kubevirt charts only (preserve cdi-* charts)
+rm -rf charts/kubevirt-operator charts/kubevirt-cr
+mkdir -p charts
 
 while IFS= read -r asset; do
   name=$(echo "$asset" | jq -r '.name')
@@ -55,6 +64,8 @@ appVersion: "${CHART_VERSION}"
 EOF
 
 done <<< "$ASSETS"
+
+trap - ERR
 
 git add charts/
 git commit -m "chore: sync kubevirt ${VERSION}"

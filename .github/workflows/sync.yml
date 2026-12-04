@@ -53,6 +53,11 @@ jobs:
       - name: Push
         run: git push origin HEAD --tags
 
+      # not a separate tag-triggered workflow: a tag pushed with GITHUB_TOKEN
+      # never starts one, which is how v1.9.1 through v1.10.0 went unpublished
+      - name: Publish charts
+        run: nix develop --command bin/publish --push
+
       - name: Create GitHub releases
         run: nix develop --command bin/create-releases
         env:

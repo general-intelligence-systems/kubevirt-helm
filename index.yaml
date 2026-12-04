@@ -770,20 +770,20 @@ entries:
         - cdi-cr-1.55.2.tgz
       created: "2026-04-13T01:58:58Z"
     - name: cdi-cr
-      version: "1.56.0-rc0"
-      appVersion: "1.56.0-rc0"
-      description: CDI cdi-cr manifests
-      digest: "d38bda87c4ea08c9f9b27f10025c0bd9dfd7be47ee4312a5040a7a8c2d0b5df9"
-      urls:
-        - cdi-cr-1.56.0-rc0.tgz
-      created: "2026-04-13T01:58:59Z"
-    - name: cdi-cr
       version: "1.56.0"
       appVersion: "1.56.0"
       description: CDI cdi-cr manifests
       digest: "5765c4463a28adafbec5312dc1393b8a77678cbcd5ac51659f51ef6ae060fa43"
       urls:
         - cdi-cr-1.56.0.tgz
+      created: "2026-04-13T01:58:59Z"
+    - name: cdi-cr
+      version: "1.56.0-rc0"
+      appVersion: "1.56.0-rc0"
+      description: CDI cdi-cr manifests
+      digest: "d38bda87c4ea08c9f9b27f10025c0bd9dfd7be47ee4312a5040a7a8c2d0b5df9"
+      urls:
+        - cdi-cr-1.56.0-rc0.tgz
       created: "2026-04-13T01:58:59Z"
     - name: cdi-cr
       version: "1.56.1"
@@ -793,6 +793,14 @@ entries:
       urls:
         - cdi-cr-1.56.1.tgz
       created: "2026-04-13T01:59:01Z"
+    - name: cdi-cr
+      version: "1.57.0"
+      appVersion: "1.57.0"
+      description: CDI cdi-cr manifests
+      digest: "9e5c518ffeb3cb4862d5ca4bea54caf35cd2df2690cace998994c59f6e6e09a8"
+      urls:
+        - cdi-cr-1.57.0.tgz
+      created: "2026-04-13T01:59:02Z"
     - name: cdi-cr
       version: "1.57.0-alpha1"
       appVersion: "1.57.0-alpha1"
@@ -810,14 +818,6 @@ entries:
         - cdi-cr-1.57.0-rc1.tgz
       created: "2026-04-13T01:59:01Z"
     - name: cdi-cr
-      version: "1.57.0"
-      appVersion: "1.57.0"
-      description: CDI cdi-cr manifests
-      digest: "9e5c518ffeb3cb4862d5ca4bea54caf35cd2df2690cace998994c59f6e6e09a8"
-      urls:
-        - cdi-cr-1.57.0.tgz
-      created: "2026-04-13T01:59:02Z"
-    - name: cdi-cr
       version: "1.57.1"
       appVersion: "1.57.1"
       description: CDI cdi-cr manifests
@@ -826,14 +826,6 @@ entries:
         - cdi-cr-1.57.1.tgz
       created: "2026-04-13T01:59:06Z"
     - name: cdi-cr
-      version: "1.58.0-rc1"
-      appVersion: "1.58.0-rc1"
-      description: CDI cdi-cr manifests
-      digest: "fc92f9d76ed5cc6d3ba79f4d5a9edc1916a106d54d371c1e5a84566136be05b3"
-      urls:
-        - cdi-cr-1.58.0-rc1.tgz
-      created: "2026-04-13T01:59:02Z"
-    - name: cdi-cr
       version: "1.58.0"
       appVersion: "1.58.0"
       description: CDI cdi-cr manifests
@@ -841,6 +833,14 @@ entries:
       urls:
         - cdi-cr-1.58.0.tgz
       created: "2026-04-13T01:59:03Z"
+    - name: cdi-cr
+      version: "1.58.0-rc1"
+      appVersion: "1.58.0-rc1"
+      description: CDI cdi-cr manifests
+      digest: "fc92f9d76ed5cc6d3ba79f4d5a9edc1916a106d54d371c1e5a84566136be05b3"
+      urls:
+        - cdi-cr-1.58.0-rc1.tgz
+      created: "2026-04-13T01:59:02Z"
     - name: cdi-cr
       version: "1.58.1"
       appVersion: "1.58.1"
@@ -994,20 +994,20 @@ entries:
         - cdi-cr-1.62.0.tgz
       created: "2026-04-13T01:59:10Z"
     - name: cdi-cr
-      version: "1.63.0-alpha.0"
-      appVersion: "1.63.0-alpha.0"
-      description: CDI cdi-cr manifests
-      digest: "b49131d54ebbbab2efff3b4ffc1f8c4c73ee0f542027b88b1cc5196c0b7101f6"
-      urls:
-        - cdi-cr-1.63.0-alpha.0.tgz
-      created: "2026-04-13T01:59:11Z"
-    - name: cdi-cr
       version: "1.63.0"
       appVersion: "1.63.0"
       description: CDI cdi-cr manifests
       digest: "4b2f6f81d9a6f4224fa6000ddf8f85ead0170ee096311749202783c9e2a499f8"
       urls:
         - cdi-cr-1.63.0.tgz
+      created: "2026-04-13T01:59:11Z"
+    - name: cdi-cr
+      version: "1.63.0-alpha.0"
+      appVersion: "1.63.0-alpha.0"
+      description: CDI cdi-cr manifests
+      digest: "b49131d54ebbbab2efff3b4ffc1f8c4c73ee0f542027b88b1cc5196c0b7101f6"
+      urls:
+        - cdi-cr-1.63.0-alpha.0.tgz
       created: "2026-04-13T01:59:11Z"
     - name: cdi-cr
       version: "1.63.1"
@@ -1041,7 +1041,135 @@ entries:
       urls:
         - cdi-cr-1.66.0.tgz
       created: "2026-08-06T01:50:29Z"
+    - name: cdi-cr
+      version: "1.66.1"
+      appVersion: "1.66.1"
+      description: CDI cdi-cr manifests
+      digest: "4764f21d4eacf8e3bf734b728b0448ff9046de7cb6496693a1672b039af785aa"
+      urls:
+        - cdi-cr-1.66.1.tgz
+      created: "2026-09-07T02:07:33Z"
+    - name: cdi-cr
+      version: "1.67.0"
+      appVersion: "1.67.0"
+      description: CDI cdi-cr manifests
+      digest: "ea4552a75ff4f6860c689ae7149dc9ee789ce896e53f2b1554aabf093e38c197"
+      urls:
+        - cdi-cr-1.67.0.tgz
+      created: "2026-12-03T23:01:36Z"
+    - name: cdi-cr
+      version: "1.67.0-rc.0"
+      appVersion: "1.67.0-rc.0"
+      description: CDI cdi-cr manifests
+      digest: "591cb1e3bfa115f7b4492443e6e558b76954022ee0b79889249006689df0e1e7"
+      urls:
+        - cdi-cr-1.67.0-rc.0.tgz
+      created: "2026-11-26T06:10:52Z"
   cdi-operator:
+    - name: cdi-operator
+      version: "1.5.1"
+      appVersion: "1.5.1"
+      description: CDI cdi-operator manifests
+      digest: "7ad33cf7ef86668746b731a2bd7860de4359c7bf281fe9f02cc63c06f3f6bef7"
+      urls:
+        - cdi-operator-1.5.1.tgz
+      created: "2026-04-13T01:58:22Z"
+    - name: cdi-operator
+      version: "1.5.2"
+      appVersion: "1.5.2"
+      description: CDI cdi-operator manifests
+      digest: "945089354371294b0fbb3b1822621d152dafa09b03ead163ab0af47f254d1e98"
+      urls:
+        - cdi-operator-1.5.2.tgz
+      created: "2026-04-14T01:53:16Z"
+    - name: cdi-operator
+      version: "1.5.3"
+      appVersion: "1.5.3"
+      description: CDI cdi-operator manifests
+      digest: "fb080ebf8e96e29c696c975693bce903d331f4c60403d94dad73fa3cd9cc9df6"
+      urls:
+        - cdi-operator-1.5.3.tgz
+      created: "2026-08-07T02:13:26Z"
+    - name: cdi-operator
+      version: "1.5.4"
+      appVersion: "1.5.4"
+      description: CDI cdi-operator manifests
+      digest: "f471dbd35873092c11ed84fe1768ccdc188c493d0c79148429166139a0662b58"
+      urls:
+        - cdi-operator-1.5.4.tgz
+      created: "2026-08-26T23:34:55Z"
+    - name: cdi-operator
+      version: "1.6.0"
+      appVersion: "1.6.0"
+      description: CDI cdi-operator manifests
+      digest: "d1de903240e1d8f4aa4f3ece1b16a0ac8e0e3cfada07f1dfb051277b01d13737"
+      urls:
+        - cdi-operator-1.6.0.tgz
+      created: "2026-08-26T23:34:56Z"
+    - name: cdi-operator
+      version: "1.7.0"
+      appVersion: "1.7.0"
+      description: CDI cdi-operator manifests
+      digest: "ed807d9315f94f58b83a6f40b12e9b88c5dcad3ea5d510d43c778f4a9ddb5b26"
+      urls:
+        - cdi-operator-1.7.0.tgz
+      created: "2026-08-26T23:34:56Z"
+    - name: cdi-operator
+      version: "1.8.0"
+      appVersion: "1.8.0"
+      description: CDI cdi-operator manifests
+      digest: "ab4caf141546956123d21fe8ee0581830a1001c13655042a139fa51b6b3cbe37"
+      urls:
+        - cdi-operator-1.8.0.tgz
+      created: "2026-08-26T23:34:56Z"
+    - name: cdi-operator
+      version: "1.9.0"
+      appVersion: "1.9.0"
+      description: CDI cdi-operator manifests
+      digest: "1324fe02a8f2314b1c78ef2d104a154da6bc04d35c2bf4fb8d038785d46d8034"
+      urls:
+        - cdi-operator-1.9.0.tgz
+      created: "2026-08-26T23:34:57Z"
+    - name: cdi-operator
+      version: "1.9.1"
+      appVersion: "1.9.1"
+      description: CDI cdi-operator manifests
+      digest: "b11a3b8307884179b89c6d533434dac50f60c8446c77c8bbda9e146c46ef3f81"
+      urls:
+        - cdi-operator-1.9.1.tgz
+      created: "2026-08-26T23:34:57Z"
+    - name: cdi-operator
+      version: "1.9.2"
+      appVersion: "1.9.2"
+      description: CDI cdi-operator manifests
+      digest: "64cc4cc2eec490f63ca76d81ab078b3cfb99708dc6c12b98fefe50e215ffc192"
+      urls:
+        - cdi-operator-1.9.2.tgz
+      created: "2026-08-26T23:34:57Z"
+    - name: cdi-operator
+      version: "1.9.3"
+      appVersion: "1.9.3"
+      description: CDI cdi-operator manifests
+      digest: "ecea979edcdfce7c332ac19424765722d49dba0ff1628bcd11d9c1da8c39aa6a"
+      urls:
+        - cdi-operator-1.9.3.tgz
+      created: "2026-08-26T23:34:57Z"
+    - name: cdi-operator
+      version: "1.9.4"
+      appVersion: "1.9.4"
+      description: CDI cdi-operator manifests
+      digest: "1eff3b93c75c9057f8c4c3d0e8c4567c21401005702b23354473a7ddd7acc2f1"
+      urls:
+        - cdi-operator-1.9.4.tgz
+      created: "2026-08-26T23:34:58Z"
+    - name: cdi-operator
+      version: "1.9.5"
+      appVersion: "1.9.5"
+      description: CDI cdi-operator manifests
+      digest: "a6fd38381bbd066fdc23661f70bc3d1739118844da55b1cf2ccf99823c2f06e5"
+      urls:
+        - cdi-operator-1.9.5.tgz
+      created: "2026-08-26T23:34:58Z"
     - name: cdi-operator
       version: "1.10.0"
       appVersion: "1.10.0"
@@ -1715,38 +1843,6 @@ entries:
         - cdi-operator-1.49.0.tgz
       created: "2026-04-13T01:58:55Z"
     - name: cdi-operator
-      version: "1.5.1"
-      appVersion: "1.5.1"
-      description: CDI cdi-operator manifests
-      digest: "7ad33cf7ef86668746b731a2bd7860de4359c7bf281fe9f02cc63c06f3f6bef7"
-      urls:
-        - cdi-operator-1.5.1.tgz
-      created: "2026-04-13T01:58:22Z"
-    - name: cdi-operator
-      version: "1.5.2"
-      appVersion: "1.5.2"
-      description: CDI cdi-operator manifests
-      digest: "945089354371294b0fbb3b1822621d152dafa09b03ead163ab0af47f254d1e98"
-      urls:
-        - cdi-operator-1.5.2.tgz
-      created: "2026-04-14T01:53:16Z"
-    - name: cdi-operator
-      version: "1.5.3"
-      appVersion: "1.5.3"
-      description: CDI cdi-operator manifests
-      digest: "fb080ebf8e96e29c696c975693bce903d331f4c60403d94dad73fa3cd9cc9df6"
-      urls:
-        - cdi-operator-1.5.3.tgz
-      created: "2026-08-07T02:13:26Z"
-    - name: cdi-operator
-      version: "1.5.4"
-      appVersion: "1.5.4"
-      description: CDI cdi-operator manifests
-      digest: "f471dbd35873092c11ed84fe1768ccdc188c493d0c79148429166139a0662b58"
-      urls:
-        - cdi-operator-1.5.4.tgz
-      created: "2026-08-26T23:34:55Z"
-    - name: cdi-operator
       version: "1.50.0"
       appVersion: "1.50.0"
       description: CDI cdi-operator manifests
@@ -1843,20 +1939,20 @@ entries:
         - cdi-operator-1.55.2.tgz
       created: "2026-04-13T01:58:58Z"
     - name: cdi-operator
-      version: "1.56.0-rc0"
-      appVersion: "1.56.0-rc0"
-      description: CDI cdi-operator manifests
-      digest: "f929334800c0fef65df1df5e13d3ba386a8c5f08805840335046a70dc64a0007"
-      urls:
-        - cdi-operator-1.56.0-rc0.tgz
-      created: "2026-04-13T01:58:59Z"
-    - name: cdi-operator
       version: "1.56.0"
       appVersion: "1.56.0"
       description: CDI cdi-operator manifests
       digest: "9b0e27cc0b940f26d7afdd320fd6ba9bc6f6531e365861d56398258dcab5f394"
       urls:
         - cdi-operator-1.56.0.tgz
+      created: "2026-04-13T01:58:59Z"
+    - name: cdi-operator
+      version: "1.56.0-rc0"
+      appVersion: "1.56.0-rc0"
+      description: CDI cdi-operator manifests
+      digest: "f929334800c0fef65df1df5e13d3ba386a8c5f08805840335046a70dc64a0007"
+      urls:
+        - cdi-operator-1.56.0-rc0.tgz
       created: "2026-04-13T01:58:59Z"
     - name: cdi-operator
       version: "1.56.1"
@@ -1866,6 +1962,14 @@ entries:
       urls:
         - cdi-operator-1.56.1.tgz
       created: "2026-04-13T01:59:01Z"
+    - name: cdi-operator
+      version: "1.57.0"
+      appVersion: "1.57.0"
+      description: CDI cdi-operator manifests
+      digest: "a533b6d6175f5637767d3a6164379bbd7063c1666498eba424dddb68412f6c91"
+      urls:
+        - cdi-operator-1.57.0.tgz
+      created: "2026-04-13T01:59:02Z"
     - name: cdi-operator
       version: "1.57.0-alpha1"
       appVersion: "1.57.0-alpha1"
@@ -1883,14 +1987,6 @@ entries:
         - cdi-operator-1.57.0-rc1.tgz
       created: "2026-04-13T01:59:01Z"
     - name: cdi-operator
-      version: "1.57.0"
-      appVersion: "1.57.0"
-      description: CDI cdi-operator manifests
-      digest: "a533b6d6175f5637767d3a6164379bbd7063c1666498eba424dddb68412f6c91"
-      urls:
-        - cdi-operator-1.57.0.tgz
-      created: "2026-04-13T01:59:02Z"
-    - name: cdi-operator
       version: "1.57.1"
       appVersion: "1.57.1"
       description: CDI cdi-operator manifests
@@ -1899,14 +1995,6 @@ entries:
         - cdi-operator-1.57.1.tgz
       created: "2026-04-13T01:59:06Z"
     - name: cdi-operator
-      version: "1.58.0-rc1"
-      appVersion: "1.58.0-rc1"
-      description: CDI cdi-operator manifests
-      digest: "a0926596044c7bc192712d7276988a56a080d6049d62da1827dc457db0cbfd3f"
-      urls:
-        - cdi-operator-1.58.0-rc1.tgz
-      created: "2026-04-13T01:59:02Z"
-    - name: cdi-operator
       version: "1.58.0"
       appVersion: "1.58.0"
       description: CDI cdi-operator manifests
@@ -1914,6 +2002,14 @@ entries:
       urls:
         - cdi-operator-1.58.0.tgz
       created: "2026-04-13T01:59:03Z"
+    - name: cdi-operator
+      version: "1.58.0-rc1"
+      appVersion: "1.58.0-rc1"
+      description: CDI cdi-operator manifests
+      digest: "a0926596044c7bc192712d7276988a56a080d6049d62da1827dc457db0cbfd3f"
+      urls:
+        - cdi-operator-1.58.0-rc1.tgz
+      created: "2026-04-13T01:59:02Z"
     - name: cdi-operator
       version: "1.58.1"
       appVersion: "1.58.1"
@@ -1970,14 +2066,6 @@ entries:
       urls:
         - cdi-operator-1.59.2.tgz
       created: "2026-04-13T01:59:07Z"
-    - name: cdi-operator
-      version: "1.6.0"
-      appVersion: "1.6.0"
-      description: CDI cdi-operator manifests
-      digest: "d1de903240e1d8f4aa4f3ece1b16a0ac8e0e3cfada07f1dfb051277b01d13737"
-      urls:
-        - cdi-operator-1.6.0.tgz
-      created: "2026-08-26T23:34:56Z"
     - name: cdi-operator
       version: "1.60.1"
       appVersion: "1.60.1"
@@ -2075,20 +2163,20 @@ entries:
         - cdi-operator-1.62.0.tgz
       created: "2026-04-13T01:59:10Z"
     - name: cdi-operator
-      version: "1.63.0-alpha.0"
-      appVersion: "1.63.0-alpha.0"
-      description: CDI cdi-operator manifests
-      digest: "997dbcd6e861dce80123f9559cf39f055a115ac2503b3b3d25d5ee14db619a69"
-      urls:
-        - cdi-operator-1.63.0-alpha.0.tgz
-      created: "2026-04-13T01:59:11Z"
-    - name: cdi-operator
       version: "1.63.0"
       appVersion: "1.63.0"
       description: CDI cdi-operator manifests
       digest: "259128d1e64c8de19462dfe30f5fa9393ccb23a188cdd39928f76df662d6b5f5"
       urls:
         - cdi-operator-1.63.0.tgz
+      created: "2026-04-13T01:59:11Z"
+    - name: cdi-operator
+      version: "1.63.0-alpha.0"
+      appVersion: "1.63.0-alpha.0"
+      description: CDI cdi-operator manifests
+      digest: "997dbcd6e861dce80123f9559cf39f055a115ac2503b3b3d25d5ee14db619a69"
+      urls:
+        - cdi-operator-1.63.0-alpha.0.tgz
       created: "2026-04-13T01:59:11Z"
     - name: cdi-operator
       version: "1.63.1"
@@ -2123,69 +2211,29 @@ entries:
         - cdi-operator-1.66.0.tgz
       created: "2026-08-06T01:50:29Z"
     - name: cdi-operator
-      version: "1.7.0"
-      appVersion: "1.7.0"
+      version: "1.66.1"
+      appVersion: "1.66.1"
       description: CDI cdi-operator manifests
-      digest: "ed807d9315f94f58b83a6f40b12e9b88c5dcad3ea5d510d43c778f4a9ddb5b26"
+      digest: "a36ce84d444e71e760fd4118284af99fe0ecad7b444780297347818d3af8ecf3"
       urls:
-        - cdi-operator-1.7.0.tgz
-      created: "2026-08-26T23:34:56Z"
+        - cdi-operator-1.66.1.tgz
+      created: "2026-09-07T02:07:33Z"
     - name: cdi-operator
-      version: "1.8.0"
-      appVersion: "1.8.0"
+      version: "1.67.0"
+      appVersion: "1.67.0"
       description: CDI cdi-operator manifests
-      digest: "ab4caf141546956123d21fe8ee0581830a1001c13655042a139fa51b6b3cbe37"
+      digest: "588de18a61a447d685adfc71d7685e69d22429e3be2ee655a3fe87fad7fae173"
       urls:
-        - cdi-operator-1.8.0.tgz
-      created: "2026-08-26T23:34:56Z"
+        - cdi-operator-1.67.0.tgz
+      created: "2026-12-03T23:01:36Z"
     - name: cdi-operator
-      version: "1.9.0"
-      appVersion: "1.9.0"
+      version: "1.67.0-rc.0"
+      appVersion: "1.67.0-rc.0"
       description: CDI cdi-operator manifests
-      digest: "1324fe02a8f2314b1c78ef2d104a154da6bc04d35c2bf4fb8d038785d46d8034"
+      digest: "c6fa688fc61bc68fdbf474041e6c6aadf81f012daf6c30ee6693f223d0eb1b83"
       urls:
-        - cdi-operator-1.9.0.tgz
-      created: "2026-08-26T23:34:57Z"
-    - name: cdi-operator
-      version: "1.9.1"
-      appVersion: "1.9.1"
-      description: CDI cdi-operator manifests
-      digest: "b11a3b8307884179b89c6d533434dac50f60c8446c77c8bbda9e146c46ef3f81"
-      urls:
-        - cdi-operator-1.9.1.tgz
-      created: "2026-08-26T23:34:57Z"
-    - name: cdi-operator
-      version: "1.9.2"
-      appVersion: "1.9.2"
-      description: CDI cdi-operator manifests
-      digest: "64cc4cc2eec490f63ca76d81ab078b3cfb99708dc6c12b98fefe50e215ffc192"
-      urls:
-        - cdi-operator-1.9.2.tgz
-      created: "2026-08-26T23:34:57Z"
-    - name: cdi-operator
-      version: "1.9.3"
-      appVersion: "1.9.3"
-      description: CDI cdi-operator manifests
-      digest: "ecea979edcdfce7c332ac19424765722d49dba0ff1628bcd11d9c1da8c39aa6a"
-      urls:
-        - cdi-operator-1.9.3.tgz
-      created: "2026-08-26T23:34:57Z"
-    - name: cdi-operator
-      version: "1.9.4"
-      appVersion: "1.9.4"
-      description: CDI cdi-operator manifests
-      digest: "1eff3b93c75c9057f8c4c3d0e8c4567c21401005702b23354473a7ddd7acc2f1"
-      urls:
-        - cdi-operator-1.9.4.tgz
-      created: "2026-08-26T23:34:58Z"
-    - name: cdi-operator
-      version: "1.9.5"
-      appVersion: "1.9.5"
-      description: CDI cdi-operator manifests
-      digest: "a6fd38381bbd066fdc23661f70bc3d1739118844da55b1cf2ccf99823c2f06e5"
-      urls:
-        - cdi-operator-1.9.5.tgz
-      created: "2026-08-26T23:34:58Z"
+        - cdi-operator-1.67.0-rc.0.tgz
+      created: "2026-11-26T06:10:52Z"
   kubevirt-cr:
     - name: kubevirt-cr
       version: "0.12.0"
@@ -2260,14 +2308,6 @@ entries:
         - kubevirt-cr-0.14.0.tgz
       created: "2026-03-13T19:08:37Z"
     - name: kubevirt-cr
-      version: "0.15.0-alpha.0"
-      appVersion: "0.15.0-alpha.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "4dd143ec3e500ece14cb6bf4a43c788ef516525313064ed9b39e19c3505d3a45"
-      urls:
-        - kubevirt-cr-0.15.0-alpha.0.tgz
-      created: "2026-03-13T19:08:38Z"
-    - name: kubevirt-cr
       version: "0.15.0"
       appVersion: "0.15.0"
       description: KubeVirt kubevirt-cr manifests
@@ -2276,13 +2316,13 @@ entries:
         - kubevirt-cr-0.15.0.tgz
       created: "2026-03-13T19:08:40Z"
     - name: kubevirt-cr
-      version: "0.16.0-alpha.0"
-      appVersion: "0.16.0-alpha.0"
+      version: "0.15.0-alpha.0"
+      appVersion: "0.15.0-alpha.0"
       description: KubeVirt kubevirt-cr manifests
-      digest: "74003835fd7256a5dbe0c7f177fe994df21924bfe38b69e85ba9afb650c7ffb5"
+      digest: "4dd143ec3e500ece14cb6bf4a43c788ef516525313064ed9b39e19c3505d3a45"
       urls:
-        - kubevirt-cr-0.16.0-alpha.0.tgz
-      created: "2026-03-13T19:08:41Z"
+        - kubevirt-cr-0.15.0-alpha.0.tgz
+      created: "2026-03-13T19:08:38Z"
     - name: kubevirt-cr
       version: "0.16.0"
       appVersion: "0.16.0"
@@ -2291,6 +2331,14 @@ entries:
       urls:
         - kubevirt-cr-0.16.0.tgz
       created: "2026-03-13T19:08:42Z"
+    - name: kubevirt-cr
+      version: "0.16.0-alpha.0"
+      appVersion: "0.16.0-alpha.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "74003835fd7256a5dbe0c7f177fe994df21924bfe38b69e85ba9afb650c7ffb5"
+      urls:
+        - kubevirt-cr-0.16.0-alpha.0.tgz
+      created: "2026-03-13T19:08:41Z"
     - name: kubevirt-cr
       version: "0.16.1"
       appVersion: "0.16.1"
@@ -2316,14 +2364,6 @@ entries:
         - kubevirt-cr-0.16.3.tgz
       created: "2026-03-13T19:08:48Z"
     - name: kubevirt-cr
-      version: "0.17.0-alpha.0"
-      appVersion: "0.17.0-alpha.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "b61970ddd482a05940ec3eaf9c19d5e5a1e0fa012915bfbd87d798f6e493550e"
-      urls:
-        - kubevirt-cr-0.17.0-alpha.0.tgz
-      created: "2026-03-13T19:08:46Z"
-    - name: kubevirt-cr
       version: "0.17.0"
       appVersion: "0.17.0"
       description: KubeVirt kubevirt-cr manifests
@@ -2331,6 +2371,14 @@ entries:
       urls:
         - kubevirt-cr-0.17.0.tgz
       created: "2026-03-13T19:09:37Z"
+    - name: kubevirt-cr
+      version: "0.17.0-alpha.0"
+      appVersion: "0.17.0-alpha.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "b61970ddd482a05940ec3eaf9c19d5e5a1e0fa012915bfbd87d798f6e493550e"
+      urls:
+        - kubevirt-cr-0.17.0-alpha.0.tgz
+      created: "2026-03-13T19:08:46Z"
     - name: kubevirt-cr
       version: "0.17.1"
       appVersion: "0.17.1"
@@ -2380,14 +2428,6 @@ entries:
         - kubevirt-cr-0.18.1.tgz
       created: "2026-03-13T19:09:42Z"
     - name: kubevirt-cr
-      version: "0.19.0-rc.0"
-      appVersion: "0.19.0-rc.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "690d0cdaccff688e8f4ca605ba207465f0d825879a118b2c6fbe909ec7652d05"
-      urls:
-        - kubevirt-cr-0.19.0-rc.0.tgz
-      created: "2026-03-13T19:09:47Z"
-    - name: kubevirt-cr
       version: "0.19.0"
       appVersion: "0.19.0"
       description: KubeVirt kubevirt-cr manifests
@@ -2395,6 +2435,14 @@ entries:
       urls:
         - kubevirt-cr-0.19.0.tgz
       created: "2026-03-13T19:09:48Z"
+    - name: kubevirt-cr
+      version: "0.19.0-rc.0"
+      appVersion: "0.19.0-rc.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "690d0cdaccff688e8f4ca605ba207465f0d825879a118b2c6fbe909ec7652d05"
+      urls:
+        - kubevirt-cr-0.19.0-rc.0.tgz
+      created: "2026-03-13T19:09:47Z"
     - name: kubevirt-cr
       version: "0.20.1"
       appVersion: "0.20.1"
@@ -2516,14 +2564,6 @@ entries:
         - kubevirt-cr-0.24.0.tgz
       created: "2026-03-13T19:10:14Z"
     - name: kubevirt-cr
-      version: "0.25.0-rc.0"
-      appVersion: "0.25.0-rc.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "a577a4fe1a0719b5812fe3321b684c4fbc9f946d6113c08f200e302190af07ce"
-      urls:
-        - kubevirt-cr-0.25.0-rc.0.tgz
-      created: "2026-03-13T19:10:15Z"
-    - name: kubevirt-cr
       version: "0.25.0"
       appVersion: "0.25.0"
       description: KubeVirt kubevirt-cr manifests
@@ -2532,13 +2572,13 @@ entries:
         - kubevirt-cr-0.25.0.tgz
       created: "2026-03-13T19:10:18Z"
     - name: kubevirt-cr
-      version: "0.26.0-rc.0"
-      appVersion: "0.26.0-rc.0"
+      version: "0.25.0-rc.0"
+      appVersion: "0.25.0-rc.0"
       description: KubeVirt kubevirt-cr manifests
-      digest: "634a2d28dcf20ab8763811c4e90501773f9400c2e27f53f49b52616a2bc943ed"
+      digest: "a577a4fe1a0719b5812fe3321b684c4fbc9f946d6113c08f200e302190af07ce"
       urls:
-        - kubevirt-cr-0.26.0-rc.0.tgz
-      created: "2026-03-13T19:10:21Z"
+        - kubevirt-cr-0.25.0-rc.0.tgz
+      created: "2026-03-13T19:10:15Z"
     - name: kubevirt-cr
       version: "0.26.0"
       appVersion: "0.26.0"
@@ -2547,6 +2587,14 @@ entries:
       urls:
         - kubevirt-cr-0.26.0.tgz
       created: "2026-03-13T19:10:22Z"
+    - name: kubevirt-cr
+      version: "0.26.0-rc.0"
+      appVersion: "0.26.0-rc.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "634a2d28dcf20ab8763811c4e90501773f9400c2e27f53f49b52616a2bc943ed"
+      urls:
+        - kubevirt-cr-0.26.0-rc.0.tgz
+      created: "2026-03-13T19:10:21Z"
     - name: kubevirt-cr
       version: "0.26.1"
       appVersion: "0.26.1"
@@ -2588,6 +2636,14 @@ entries:
         - kubevirt-cr-0.26.5.tgz
       created: "2026-03-13T19:10:37Z"
     - name: kubevirt-cr
+      version: "0.27.0"
+      appVersion: "0.27.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "55e9eb2c127b59e67461ef6f4b214051a75e459b9729f0e7aa0d0b9730314be8"
+      urls:
+        - kubevirt-cr-0.27.0.tgz
+      created: "2026-03-13T19:10:28Z"
+    - name: kubevirt-cr
       version: "0.27.0-rc.0"
       appVersion: "0.27.0-rc.0"
       description: KubeVirt kubevirt-cr manifests
@@ -2596,13 +2652,13 @@ entries:
         - kubevirt-cr-0.27.0-rc.0.tgz
       created: "2026-03-13T19:10:26Z"
     - name: kubevirt-cr
-      version: "0.27.0"
-      appVersion: "0.27.0"
+      version: "0.28.0"
+      appVersion: "0.28.0"
       description: KubeVirt kubevirt-cr manifests
-      digest: "55e9eb2c127b59e67461ef6f4b214051a75e459b9729f0e7aa0d0b9730314be8"
+      digest: "ee401d4d298265d1d38e1d71f976b81d3aa29dc771b7e36874f0e335048bb5b1"
       urls:
-        - kubevirt-cr-0.27.0.tgz
-      created: "2026-03-13T19:10:28Z"
+        - kubevirt-cr-0.28.0.tgz
+      created: "2026-03-13T19:10:35Z"
     - name: kubevirt-cr
       version: "0.28.0-rc.0"
       appVersion: "0.28.0-rc.0"
@@ -2628,13 +2684,13 @@ entries:
         - kubevirt-cr-0.28.0-rc.2.tgz
       created: "2026-03-13T19:10:34Z"
     - name: kubevirt-cr
-      version: "0.28.0"
-      appVersion: "0.28.0"
+      version: "0.29.0"
+      appVersion: "0.29.0"
       description: KubeVirt kubevirt-cr manifests
-      digest: "ee401d4d298265d1d38e1d71f976b81d3aa29dc771b7e36874f0e335048bb5b1"
+      digest: "197aca548aef24dbc98534afdb777c9ed842117d6fc035b151a05823a6f193ed"
       urls:
-        - kubevirt-cr-0.28.0.tgz
-      created: "2026-03-13T19:10:35Z"
+        - kubevirt-cr-0.29.0.tgz
+      created: "2026-03-13T19:10:40Z"
     - name: kubevirt-cr
       version: "0.29.0-rc.0"
       appVersion: "0.29.0-rc.0"
@@ -2652,14 +2708,6 @@ entries:
         - kubevirt-cr-0.29.0-rc.1.tgz
       created: "2026-03-13T19:10:39Z"
     - name: kubevirt-cr
-      version: "0.29.0"
-      appVersion: "0.29.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "197aca548aef24dbc98534afdb777c9ed842117d6fc035b151a05823a6f193ed"
-      urls:
-        - kubevirt-cr-0.29.0.tgz
-      created: "2026-03-13T19:10:40Z"
-    - name: kubevirt-cr
       version: "0.29.2"
       appVersion: "0.29.2"
       description: KubeVirt kubevirt-cr manifests
@@ -2667,6 +2715,14 @@ entries:
       urls:
         - kubevirt-cr-0.29.2.tgz
       created: "2026-03-13T19:10:42Z"
+    - name: kubevirt-cr
+      version: "0.30.0"
+      appVersion: "0.30.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "3b9fbc4372ded82fd1bb469c6007789656d3cd1db635d3665c0447f032201dce"
+      urls:
+        - kubevirt-cr-0.30.0.tgz
+      created: "2026-03-13T19:10:49Z"
     - name: kubevirt-cr
       version: "0.30.0-rc.1"
       appVersion: "0.30.0-rc.1"
@@ -2699,14 +2755,6 @@ entries:
       urls:
         - kubevirt-cr-0.30.0-rc.4.tgz
       created: "2026-03-13T19:10:48Z"
-    - name: kubevirt-cr
-      version: "0.30.0"
-      appVersion: "0.30.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "3b9fbc4372ded82fd1bb469c6007789656d3cd1db635d3665c0447f032201dce"
-      urls:
-        - kubevirt-cr-0.30.0.tgz
-      created: "2026-03-13T19:10:49Z"
     - name: kubevirt-cr
       version: "0.30.1"
       appVersion: "0.30.1"
@@ -2764,6 +2812,14 @@ entries:
         - kubevirt-cr-0.30.7.tgz
       created: "2026-03-13T19:11:10Z"
     - name: kubevirt-cr
+      version: "0.31.0"
+      appVersion: "0.31.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "256f6f3738964c106081ac1c79cba5d7a0c1912687b0ac5471d737b36b51e25e"
+      urls:
+        - kubevirt-cr-0.31.0.tgz
+      created: "2026-03-13T19:10:56Z"
+    - name: kubevirt-cr
       version: "0.31.0-rc.1"
       appVersion: "0.31.0-rc.1"
       description: KubeVirt kubevirt-cr manifests
@@ -2772,13 +2828,13 @@ entries:
         - kubevirt-cr-0.31.0-rc.1.tgz
       created: "2026-03-13T19:10:55Z"
     - name: kubevirt-cr
-      version: "0.31.0"
-      appVersion: "0.31.0"
+      version: "0.32.0"
+      appVersion: "0.32.0"
       description: KubeVirt kubevirt-cr manifests
-      digest: "256f6f3738964c106081ac1c79cba5d7a0c1912687b0ac5471d737b36b51e25e"
+      digest: "5bded05c2e099dc8e4f46dafd36d43ff0509f3c9cb939a4ec6fc33d6d5b38ab5"
       urls:
-        - kubevirt-cr-0.31.0.tgz
-      created: "2026-03-13T19:10:56Z"
+        - kubevirt-cr-0.32.0.tgz
+      created: "2026-03-13T19:11:01Z"
     - name: kubevirt-cr
       version: "0.32.0-rc.2"
       appVersion: "0.32.0-rc.2"
@@ -2788,13 +2844,13 @@ entries:
         - kubevirt-cr-0.32.0-rc.2.tgz
       created: "2026-03-13T19:11:00Z"
     - name: kubevirt-cr
-      version: "0.32.0"
-      appVersion: "0.32.0"
+      version: "0.33.0"
+      appVersion: "0.33.0"
       description: KubeVirt kubevirt-cr manifests
-      digest: "5bded05c2e099dc8e4f46dafd36d43ff0509f3c9cb939a4ec6fc33d6d5b38ab5"
+      digest: "46aeefb1ba3f29307cb98901aae6780aa1bd791639ca7ae5c297941fffdfacf4"
       urls:
-        - kubevirt-cr-0.32.0.tgz
-      created: "2026-03-13T19:11:01Z"
+        - kubevirt-cr-0.33.0.tgz
+      created: "2026-03-13T19:11:06Z"
     - name: kubevirt-cr
       version: "0.33.0-rc.0"
       appVersion: "0.33.0-rc.0"
@@ -2812,13 +2868,13 @@ entries:
         - kubevirt-cr-0.33.0-rc.1.tgz
       created: "2026-03-13T19:11:05Z"
     - name: kubevirt-cr
-      version: "0.33.0"
-      appVersion: "0.33.0"
+      version: "0.34.0"
+      appVersion: "0.34.0"
       description: KubeVirt kubevirt-cr manifests
-      digest: "46aeefb1ba3f29307cb98901aae6780aa1bd791639ca7ae5c297941fffdfacf4"
+      digest: "4a36694ed69854a4a6795fb74a0b8acd9c060c8647dbb68631694b33c82f5000"
       urls:
-        - kubevirt-cr-0.33.0.tgz
-      created: "2026-03-13T19:11:06Z"
+        - kubevirt-cr-0.34.0.tgz
+      created: "2026-03-13T19:11:09Z"
     - name: kubevirt-cr
       version: "0.34.0-rc.0"
       appVersion: "0.34.0-rc.0"
@@ -2827,14 +2883,6 @@ entries:
       urls:
         - kubevirt-cr-0.34.0-rc.0.tgz
       created: "2026-03-13T19:11:07Z"
-    - name: kubevirt-cr
-      version: "0.34.0"
-      appVersion: "0.34.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "4a36694ed69854a4a6795fb74a0b8acd9c060c8647dbb68631694b33c82f5000"
-      urls:
-        - kubevirt-cr-0.34.0.tgz
-      created: "2026-03-13T19:11:09Z"
     - name: kubevirt-cr
       version: "0.34.1"
       appVersion: "0.34.1"
@@ -2852,6 +2900,14 @@ entries:
         - kubevirt-cr-0.34.2.tgz
       created: "2026-03-13T19:11:15Z"
     - name: kubevirt-cr
+      version: "0.35.0"
+      appVersion: "0.35.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "2882d80e8c4eea0096aadaa205ab0698ead7f007f37c48a367f8a2f9a81f0927"
+      urls:
+        - kubevirt-cr-0.35.0.tgz
+      created: "2026-03-13T19:11:13Z"
+    - name: kubevirt-cr
       version: "0.35.0-rc.0"
       appVersion: "0.35.0-rc.0"
       description: KubeVirt kubevirt-cr manifests
@@ -2860,13 +2916,13 @@ entries:
         - kubevirt-cr-0.35.0-rc.0.tgz
       created: "2026-03-13T19:11:11Z"
     - name: kubevirt-cr
-      version: "0.35.0"
-      appVersion: "0.35.0"
+      version: "0.36.0"
+      appVersion: "0.36.0"
       description: KubeVirt kubevirt-cr manifests
-      digest: "2882d80e8c4eea0096aadaa205ab0698ead7f007f37c48a367f8a2f9a81f0927"
+      digest: "651bbb4f4535d4f08f48328e0351e95060b7d70391c2035f9ecb677649657c0b"
       urls:
-        - kubevirt-cr-0.35.0.tgz
-      created: "2026-03-13T19:11:13Z"
+        - kubevirt-cr-0.36.0.tgz
+      created: "2026-03-13T19:11:19Z"
     - name: kubevirt-cr
       version: "0.36.0-rc.0"
       appVersion: "0.36.0-rc.0"
@@ -2883,14 +2939,6 @@ entries:
       urls:
         - kubevirt-cr-0.36.0-rc.1.tgz
       created: "2026-03-13T19:11:18Z"
-    - name: kubevirt-cr
-      version: "0.36.0"
-      appVersion: "0.36.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "651bbb4f4535d4f08f48328e0351e95060b7d70391c2035f9ecb677649657c0b"
-      urls:
-        - kubevirt-cr-0.36.0.tgz
-      created: "2026-03-13T19:11:19Z"
     - name: kubevirt-cr
       version: "0.36.1"
       appVersion: "0.36.1"
@@ -2916,6 +2964,14 @@ entries:
         - kubevirt-cr-0.36.5.tgz
       created: "2026-03-13T19:12:28Z"
     - name: kubevirt-cr
+      version: "0.37.0"
+      appVersion: "0.37.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "484d55f62dfd647bcbcf7b484d2ccc8382263d2f959fa8ae5eecd2c1e9c966b0"
+      urls:
+        - kubevirt-cr-0.37.0.tgz
+      created: "2026-03-13T19:11:23Z"
+    - name: kubevirt-cr
       version: "0.37.0-rc.1"
       appVersion: "0.37.0-rc.1"
       description: KubeVirt kubevirt-cr manifests
@@ -2931,14 +2987,6 @@ entries:
       urls:
         - kubevirt-cr-0.37.0-rc.2.tgz
       created: "2026-03-13T19:11:22Z"
-    - name: kubevirt-cr
-      version: "0.37.0"
-      appVersion: "0.37.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "484d55f62dfd647bcbcf7b484d2ccc8382263d2f959fa8ae5eecd2c1e9c966b0"
-      urls:
-        - kubevirt-cr-0.37.0.tgz
-      created: "2026-03-13T19:11:23Z"
     - name: kubevirt-cr
       version: "0.37.1"
       appVersion: "0.37.1"
@@ -2980,6 +3028,14 @@ entries:
         - kubevirt-cr-0.38.1.tgz
       created: "2026-03-13T19:11:31Z"
     - name: kubevirt-cr
+      version: "0.39.0"
+      appVersion: "0.39.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "53d673f8c8e8e21766aa704d77751e06254606d912f9122423ffe35d12749594"
+      urls:
+        - kubevirt-cr-0.39.0.tgz
+      created: "2026-03-13T19:11:35Z"
+    - name: kubevirt-cr
       version: "0.39.0-rc.0"
       appVersion: "0.39.0-rc.0"
       description: KubeVirt kubevirt-cr manifests
@@ -2996,14 +3052,6 @@ entries:
         - kubevirt-cr-0.39.0-rc.1.tgz
       created: "2026-03-13T19:11:33Z"
     - name: kubevirt-cr
-      version: "0.39.0"
-      appVersion: "0.39.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "53d673f8c8e8e21766aa704d77751e06254606d912f9122423ffe35d12749594"
-      urls:
-        - kubevirt-cr-0.39.0.tgz
-      created: "2026-03-13T19:11:35Z"
-    - name: kubevirt-cr
       version: "0.39.1"
       appVersion: "0.39.1"
       description: KubeVirt kubevirt-cr manifests
@@ -3011,6 +3059,14 @@ entries:
       urls:
         - kubevirt-cr-0.39.1.tgz
       created: "2026-03-13T19:11:37Z"
+    - name: kubevirt-cr
+      version: "0.40.0"
+      appVersion: "0.40.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "9dfd4216043dc59fc863f4c3e379e4939d828323801faedd7958e2e4c6a7fa55"
+      urls:
+        - kubevirt-cr-0.40.0.tgz
+      created: "2026-03-13T19:11:42Z"
     - name: kubevirt-cr
       version: "0.40.0-rc.0"
       appVersion: "0.40.0-rc.0"
@@ -3036,14 +3092,6 @@ entries:
         - kubevirt-cr-0.40.0-rc.2.tgz
       created: "2026-03-13T19:11:40Z"
     - name: kubevirt-cr
-      version: "0.40.0"
-      appVersion: "0.40.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "9dfd4216043dc59fc863f4c3e379e4939d828323801faedd7958e2e4c6a7fa55"
-      urls:
-        - kubevirt-cr-0.40.0.tgz
-      created: "2026-03-13T19:11:42Z"
-    - name: kubevirt-cr
       version: "0.40.1"
       appVersion: "0.40.1"
       description: KubeVirt kubevirt-cr manifests
@@ -3051,6 +3099,14 @@ entries:
       urls:
         - kubevirt-cr-0.40.1.tgz
       created: "2026-03-13T19:12:14Z"
+    - name: kubevirt-cr
+      version: "0.41.0"
+      appVersion: "0.41.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "778dacd44d8d79af54cb73701ac6f126489da28ba3981854d851e2d234f46616"
+      urls:
+        - kubevirt-cr-0.41.0.tgz
+      created: "2026-03-13T19:11:46Z"
     - name: kubevirt-cr
       version: "0.41.0-rc.0"
       appVersion: "0.41.0-rc.0"
@@ -3067,14 +3123,6 @@ entries:
       urls:
         - kubevirt-cr-0.41.0-rc.1.tgz
       created: "2026-03-13T19:11:45Z"
-    - name: kubevirt-cr
-      version: "0.41.0"
-      appVersion: "0.41.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "778dacd44d8d79af54cb73701ac6f126489da28ba3981854d851e2d234f46616"
-      urls:
-        - kubevirt-cr-0.41.0.tgz
-      created: "2026-03-13T19:11:46Z"
     - name: kubevirt-cr
       version: "0.41.1"
       appVersion: "0.41.1"
@@ -3124,6 +3172,14 @@ entries:
         - kubevirt-cr-0.42.2.tgz
       created: "2026-03-13T19:12:17Z"
     - name: kubevirt-cr
+      version: "0.43.0"
+      appVersion: "0.43.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "3ea757025203eab30018899029ef4992c7bd3b0903ee581d01151407a421873d"
+      urls:
+        - kubevirt-cr-0.43.0.tgz
+      created: "2026-03-13T19:11:53Z"
+    - name: kubevirt-cr
       version: "0.43.0-rc.0"
       appVersion: "0.43.0-rc.0"
       description: KubeVirt kubevirt-cr manifests
@@ -3140,13 +3196,13 @@ entries:
         - kubevirt-cr-0.43.0-rc.1.tgz
       created: "2026-03-13T19:11:52Z"
     - name: kubevirt-cr
-      version: "0.43.0"
-      appVersion: "0.43.0"
+      version: "0.43.1"
+      appVersion: "0.43.1"
       description: KubeVirt kubevirt-cr manifests
-      digest: "3ea757025203eab30018899029ef4992c7bd3b0903ee581d01151407a421873d"
+      digest: "311b3a43b6dd66eb47499d90e4d025fae3c7b9f3874e60515f74d24c2b0ce082"
       urls:
-        - kubevirt-cr-0.43.0.tgz
-      created: "2026-03-13T19:11:53Z"
+        - kubevirt-cr-0.43.1.tgz
+      created: "2026-03-13T19:12:18Z"
     - name: kubevirt-cr
       version: "0.43.1-rc.1"
       appVersion: "0.43.1-rc.1"
@@ -3164,13 +3220,13 @@ entries:
         - kubevirt-cr-0.43.1-rc.2.tgz
       created: "2026-03-13T19:11:55Z"
     - name: kubevirt-cr
-      version: "0.43.1"
-      appVersion: "0.43.1"
+      version: "0.44.0"
+      appVersion: "0.44.0"
       description: KubeVirt kubevirt-cr manifests
-      digest: "311b3a43b6dd66eb47499d90e4d025fae3c7b9f3874e60515f74d24c2b0ce082"
+      digest: "e310184db41f87fa84fc31225a93c52e96bcdb64e0f9e4eb90206c39b0e53bb0"
       urls:
-        - kubevirt-cr-0.43.1.tgz
-      created: "2026-03-13T19:12:18Z"
+        - kubevirt-cr-0.44.0.tgz
+      created: "2026-03-13T19:12:03Z"
     - name: kubevirt-cr
       version: "0.44.0-rc.0"
       appVersion: "0.44.0-rc.0"
@@ -3179,14 +3235,6 @@ entries:
       urls:
         - kubevirt-cr-0.44.0-rc.0.tgz
       created: "2026-03-13T19:12:01Z"
-    - name: kubevirt-cr
-      version: "0.44.0"
-      appVersion: "0.44.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "e310184db41f87fa84fc31225a93c52e96bcdb64e0f9e4eb90206c39b0e53bb0"
-      urls:
-        - kubevirt-cr-0.44.0.tgz
-      created: "2026-03-13T19:12:03Z"
     - name: kubevirt-cr
       version: "0.44.1"
       appVersion: "0.44.1"
@@ -3212,14 +3260,6 @@ entries:
         - kubevirt-cr-0.44.3.tgz
       created: "2026-03-13T19:12:19Z"
     - name: kubevirt-cr
-      version: "0.45.0-rc.0"
-      appVersion: "0.45.0-rc.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "28bf0291453045679d1781b32eb591bfbf59845858578d5afe0e6b85ec2c945b"
-      urls:
-        - kubevirt-cr-0.45.0-rc.0.tgz
-      created: "2026-03-13T19:12:07Z"
-    - name: kubevirt-cr
       version: "0.45.0"
       appVersion: "0.45.0"
       description: KubeVirt kubevirt-cr manifests
@@ -3227,6 +3267,14 @@ entries:
       urls:
         - kubevirt-cr-0.45.0.tgz
       created: "2026-03-13T19:12:08Z"
+    - name: kubevirt-cr
+      version: "0.45.0-rc.0"
+      appVersion: "0.45.0-rc.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "28bf0291453045679d1781b32eb591bfbf59845858578d5afe0e6b85ec2c945b"
+      urls:
+        - kubevirt-cr-0.45.0-rc.0.tgz
+      created: "2026-03-13T19:12:07Z"
     - name: kubevirt-cr
       version: "0.45.1"
       appVersion: "0.45.1"
@@ -3236,14 +3284,6 @@ entries:
         - kubevirt-cr-0.45.1.tgz
       created: "2026-03-13T19:12:21Z"
     - name: kubevirt-cr
-      version: "0.46.0-rc.0"
-      appVersion: "0.46.0-rc.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "af4698acc790bea62c6fd9d73b86cf2ccee510c2ce121b53770e277c28ada85a"
-      urls:
-        - kubevirt-cr-0.46.0-rc.0.tgz
-      created: "2026-03-13T19:12:10Z"
-    - name: kubevirt-cr
       version: "0.46.0"
       appVersion: "0.46.0"
       description: KubeVirt kubevirt-cr manifests
@@ -3251,6 +3291,14 @@ entries:
       urls:
         - kubevirt-cr-0.46.0.tgz
       created: "2026-03-13T19:12:13Z"
+    - name: kubevirt-cr
+      version: "0.46.0-rc.0"
+      appVersion: "0.46.0-rc.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "af4698acc790bea62c6fd9d73b86cf2ccee510c2ce121b53770e277c28ada85a"
+      urls:
+        - kubevirt-cr-0.46.0-rc.0.tgz
+      created: "2026-03-13T19:12:10Z"
     - name: kubevirt-cr
       version: "0.46.1"
       appVersion: "0.46.1"
@@ -3276,14 +3324,6 @@ entries:
         - kubevirt-cr-0.47.1.tgz
       created: "2026-03-13T19:12:25Z"
     - name: kubevirt-cr
-      version: "0.48.0-rc.0"
-      appVersion: "0.48.0-rc.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "62e292ae24215829baae15a36facdb7b0cab7e6d6a4236aaf220020a0b99c036"
-      urls:
-        - kubevirt-cr-0.48.0-rc.0.tgz
-      created: "2026-03-13T19:12:26Z"
-    - name: kubevirt-cr
       version: "0.48.0"
       appVersion: "0.48.0"
       description: KubeVirt kubevirt-cr manifests
@@ -3291,6 +3331,14 @@ entries:
       urls:
         - kubevirt-cr-0.48.0.tgz
       created: "2026-03-13T19:12:29Z"
+    - name: kubevirt-cr
+      version: "0.48.0-rc.0"
+      appVersion: "0.48.0-rc.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "62e292ae24215829baae15a36facdb7b0cab7e6d6a4236aaf220020a0b99c036"
+      urls:
+        - kubevirt-cr-0.48.0-rc.0.tgz
+      created: "2026-03-13T19:12:26Z"
     - name: kubevirt-cr
       version: "0.48.1"
       appVersion: "0.48.1"
@@ -3300,14 +3348,6 @@ entries:
         - kubevirt-cr-0.48.1.tgz
       created: "2026-03-13T19:12:30Z"
     - name: kubevirt-cr
-      version: "0.49.0-rc.0"
-      appVersion: "0.49.0-rc.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "11666f638282b95af6dcf975ecacaad0d9e7a564fc1e1972a2d771c3c73743af"
-      urls:
-        - kubevirt-cr-0.49.0-rc.0.tgz
-      created: "2026-03-13T19:12:32Z"
-    - name: kubevirt-cr
       version: "0.49.0"
       appVersion: "0.49.0"
       description: KubeVirt kubevirt-cr manifests
@@ -3315,6 +3355,14 @@ entries:
       urls:
         - kubevirt-cr-0.49.0.tgz
       created: "2026-03-13T19:12:33Z"
+    - name: kubevirt-cr
+      version: "0.49.0-rc.0"
+      appVersion: "0.49.0-rc.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "11666f638282b95af6dcf975ecacaad0d9e7a564fc1e1972a2d771c3c73743af"
+      urls:
+        - kubevirt-cr-0.49.0-rc.0.tgz
+      created: "2026-03-13T19:12:32Z"
     - name: kubevirt-cr
       version: "0.49.1"
       appVersion: "0.49.1"
@@ -3324,14 +3372,6 @@ entries:
         - kubevirt-cr-0.49.1.tgz
       created: "2026-03-13T19:14:32Z"
     - name: kubevirt-cr
-      version: "0.50.0-rc.0"
-      appVersion: "0.50.0-rc.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "9dc94b896659b3f1d09501d950253c7db7d3b061d97d6c2fa11c9b2022c0b9a7"
-      urls:
-        - kubevirt-cr-0.50.0-rc.0.tgz
-      created: "2026-03-13T19:12:35Z"
-    - name: kubevirt-cr
       version: "0.50.0"
       appVersion: "0.50.0"
       description: KubeVirt kubevirt-cr manifests
@@ -3340,13 +3380,13 @@ entries:
         - kubevirt-cr-0.50.0.tgz
       created: "2026-03-13T19:12:36Z"
     - name: kubevirt-cr
-      version: "0.51.0-rc.0"
-      appVersion: "0.51.0-rc.0"
+      version: "0.50.0-rc.0"
+      appVersion: "0.50.0-rc.0"
       description: KubeVirt kubevirt-cr manifests
-      digest: "85d435133d1275c0c196e70753b0773c85a65f796d19f82f6aafdfb1a7b026e3"
+      digest: "9dc94b896659b3f1d09501d950253c7db7d3b061d97d6c2fa11c9b2022c0b9a7"
       urls:
-        - kubevirt-cr-0.51.0-rc.0.tgz
-      created: "2026-03-13T19:12:37Z"
+        - kubevirt-cr-0.50.0-rc.0.tgz
+      created: "2026-03-13T19:12:35Z"
     - name: kubevirt-cr
       version: "0.51.0"
       appVersion: "0.51.0"
@@ -3356,13 +3396,13 @@ entries:
         - kubevirt-cr-0.51.0.tgz
       created: "2026-03-13T19:12:39Z"
     - name: kubevirt-cr
-      version: "0.52.0-rc.0"
-      appVersion: "0.52.0-rc.0"
+      version: "0.51.0-rc.0"
+      appVersion: "0.51.0-rc.0"
       description: KubeVirt kubevirt-cr manifests
-      digest: "95891dd920e66c331ea565ddeef58de793bd1faa288c95f8b4a0153244dfccd1"
+      digest: "85d435133d1275c0c196e70753b0773c85a65f796d19f82f6aafdfb1a7b026e3"
       urls:
-        - kubevirt-cr-0.52.0-rc.0.tgz
-      created: "2026-03-13T19:12:40Z"
+        - kubevirt-cr-0.51.0-rc.0.tgz
+      created: "2026-03-13T19:12:37Z"
     - name: kubevirt-cr
       version: "0.52.0"
       appVersion: "0.52.0"
@@ -3372,13 +3412,13 @@ entries:
         - kubevirt-cr-0.52.0.tgz
       created: "2026-03-13T19:14:14Z"
     - name: kubevirt-cr
-      version: "0.53.0-rc.0"
-      appVersion: "0.53.0-rc.0"
+      version: "0.52.0-rc.0"
+      appVersion: "0.52.0-rc.0"
       description: KubeVirt kubevirt-cr manifests
-      digest: "cfb0dba5ba24b7feb98e43de088cffde3d13d3399a870d3c08f358ac5b15c351"
+      digest: "95891dd920e66c331ea565ddeef58de793bd1faa288c95f8b4a0153244dfccd1"
       urls:
-        - kubevirt-cr-0.53.0-rc.0.tgz
-      created: "2026-03-13T19:14:15Z"
+        - kubevirt-cr-0.52.0-rc.0.tgz
+      created: "2026-03-13T19:12:40Z"
     - name: kubevirt-cr
       version: "0.53.0"
       appVersion: "0.53.0"
@@ -3387,6 +3427,14 @@ entries:
       urls:
         - kubevirt-cr-0.53.0.tgz
       created: "2026-03-13T19:14:17Z"
+    - name: kubevirt-cr
+      version: "0.53.0-rc.0"
+      appVersion: "0.53.0-rc.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "cfb0dba5ba24b7feb98e43de088cffde3d13d3399a870d3c08f358ac5b15c351"
+      urls:
+        - kubevirt-cr-0.53.0-rc.0.tgz
+      created: "2026-03-13T19:14:15Z"
     - name: kubevirt-cr
       version: "0.53.1"
       appVersion: "0.53.1"
@@ -3404,14 +3452,6 @@ entries:
         - kubevirt-cr-0.53.2.tgz
       created: "2026-03-13T19:14:22Z"
     - name: kubevirt-cr
-      version: "0.54.0-rc.0"
-      appVersion: "0.54.0-rc.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "8a18c9674ee81395cfe80934a5619351503d32712f65e78be61ff69f19424596"
-      urls:
-        - kubevirt-cr-0.54.0-rc.0.tgz
-      created: "2026-03-13T19:14:19Z"
-    - name: kubevirt-cr
       version: "0.54.0"
       appVersion: "0.54.0"
       description: KubeVirt kubevirt-cr manifests
@@ -3420,13 +3460,13 @@ entries:
         - kubevirt-cr-0.54.0.tgz
       created: "2026-03-13T19:14:21Z"
     - name: kubevirt-cr
-      version: "0.55.0-rc.0"
-      appVersion: "0.55.0-rc.0"
+      version: "0.54.0-rc.0"
+      appVersion: "0.54.0-rc.0"
       description: KubeVirt kubevirt-cr manifests
-      digest: "b3f9777d0f197b5529e5eced6c7a0d598e9e5ce6257710eacdd0d7ae3449eeb8"
+      digest: "8a18c9674ee81395cfe80934a5619351503d32712f65e78be61ff69f19424596"
       urls:
-        - kubevirt-cr-0.55.0-rc.0.tgz
-      created: "2026-03-13T19:14:24Z"
+        - kubevirt-cr-0.54.0-rc.0.tgz
+      created: "2026-03-13T19:14:19Z"
     - name: kubevirt-cr
       version: "0.55.0"
       appVersion: "0.55.0"
@@ -3435,6 +3475,14 @@ entries:
       urls:
         - kubevirt-cr-0.55.0.tgz
       created: "2026-03-13T19:14:25Z"
+    - name: kubevirt-cr
+      version: "0.55.0-rc.0"
+      appVersion: "0.55.0-rc.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "b3f9777d0f197b5529e5eced6c7a0d598e9e5ce6257710eacdd0d7ae3449eeb8"
+      urls:
+        - kubevirt-cr-0.55.0-rc.0.tgz
+      created: "2026-03-13T19:14:24Z"
     - name: kubevirt-cr
       version: "0.55.1"
       appVersion: "0.55.1"
@@ -3452,6 +3500,14 @@ entries:
         - kubevirt-cr-0.55.2.tgz
       created: "2026-03-13T19:14:40Z"
     - name: kubevirt-cr
+      version: "0.56.0"
+      appVersion: "0.56.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "73a01c807ba32511e3af05ff8dcb8c312c1cb2af4a226a4b4155b59d28d7deb6"
+      urls:
+        - kubevirt-cr-0.56.0.tgz
+      created: "2026-03-13T19:14:31Z"
+    - name: kubevirt-cr
       version: "0.56.0-rc.0"
       appVersion: "0.56.0-rc.0"
       description: KubeVirt kubevirt-cr manifests
@@ -3468,14 +3524,6 @@ entries:
         - kubevirt-cr-0.56.0-rc.1.tgz
       created: "2026-03-13T19:14:29Z"
     - name: kubevirt-cr
-      version: "0.56.0"
-      appVersion: "0.56.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "73a01c807ba32511e3af05ff8dcb8c312c1cb2af4a226a4b4155b59d28d7deb6"
-      urls:
-        - kubevirt-cr-0.56.0.tgz
-      created: "2026-03-13T19:14:31Z"
-    - name: kubevirt-cr
       version: "0.56.1"
       appVersion: "0.56.1"
       description: KubeVirt kubevirt-cr manifests
@@ -3483,14 +3531,6 @@ entries:
       urls:
         - kubevirt-cr-0.56.1.tgz
       created: "2026-03-13T19:14:37Z"
-    - name: kubevirt-cr
-      version: "0.57.0-rc.0"
-      appVersion: "0.57.0-rc.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "5b448d3c78753245bf77b714d091c89e358f79941a075e3873ec37151b906bed"
-      urls:
-        - kubevirt-cr-0.57.0-rc.0.tgz
-      created: "2026-03-13T19:14:34Z"
     - name: kubevirt-cr
       version: "0.57.0"
       appVersion: "0.57.0"
@@ -3500,6 +3540,14 @@ entries:
         - kubevirt-cr-0.57.0.tgz
       created: "2026-03-13T19:14:35Z"
     - name: kubevirt-cr
+      version: "0.57.0-rc.0"
+      appVersion: "0.57.0-rc.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "5b448d3c78753245bf77b714d091c89e358f79941a075e3873ec37151b906bed"
+      urls:
+        - kubevirt-cr-0.57.0-rc.0.tgz
+      created: "2026-03-13T19:14:34Z"
+    - name: kubevirt-cr
       version: "0.57.1"
       appVersion: "0.57.1"
       description: KubeVirt kubevirt-cr manifests
@@ -3508,14 +3556,6 @@ entries:
         - kubevirt-cr-0.57.1.tgz
       created: "2026-03-13T19:14:38Z"
     - name: kubevirt-cr
-      version: "0.58.0-rc.0"
-      appVersion: "0.58.0-rc.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "31b33360f568a65f9addc059981207479c1b47612f39470b6325c0c1886e9822"
-      urls:
-        - kubevirt-cr-0.58.0-rc.0.tgz
-      created: "2026-03-13T19:14:41Z"
-    - name: kubevirt-cr
       version: "0.58.0"
       appVersion: "0.58.0"
       description: KubeVirt kubevirt-cr manifests
@@ -3523,6 +3563,14 @@ entries:
       urls:
         - kubevirt-cr-0.58.0.tgz
       created: "2026-03-13T19:14:43Z"
+    - name: kubevirt-cr
+      version: "0.58.0-rc.0"
+      appVersion: "0.58.0-rc.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "31b33360f568a65f9addc059981207479c1b47612f39470b6325c0c1886e9822"
+      urls:
+        - kubevirt-cr-0.58.0-rc.0.tgz
+      created: "2026-03-13T19:14:41Z"
     - name: kubevirt-cr
       version: "0.58.1"
       appVersion: "0.58.1"
@@ -3539,6 +3587,14 @@ entries:
       urls:
         - kubevirt-cr-0.58.2.tgz
       created: "2026-03-13T19:15:00Z"
+    - name: kubevirt-cr
+      version: "0.59.0"
+      appVersion: "0.59.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "fbd743112ae89d23a63925fbaabf52d828b17d5feca5d67ba064d704d10e3d1b"
+      urls:
+        - kubevirt-cr-0.59.0.tgz
+      created: "2026-03-13T19:14:52Z"
     - name: kubevirt-cr
       version: "0.59.0-alpha.0"
       appVersion: "0.59.0-alpha.0"
@@ -3580,14 +3636,6 @@ entries:
         - kubevirt-cr-0.59.0-rc.2.tgz
       created: "2026-03-13T19:14:51Z"
     - name: kubevirt-cr
-      version: "0.59.0"
-      appVersion: "0.59.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "fbd743112ae89d23a63925fbaabf52d828b17d5feca5d67ba064d704d10e3d1b"
-      urls:
-        - kubevirt-cr-0.59.0.tgz
-      created: "2026-03-13T19:14:52Z"
-    - name: kubevirt-cr
       version: "0.59.1"
       appVersion: "0.59.1"
       description: KubeVirt kubevirt-cr manifests
@@ -3611,6 +3659,14 @@ entries:
       urls:
         - kubevirt-cr-0.60.0-alpha.0.tgz
       created: "2026-03-13T19:14:54Z"
+    - name: kubevirt-cr
+      version: "1.0.0"
+      appVersion: "1.0.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "c2c9cb1a1a5c6749e44a1b3a63ae5b4ee143720c919d071be4e6aa22a615b86e"
+      urls:
+        - kubevirt-cr-1.0.0.tgz
+      created: "2026-03-13T19:15:07Z"
     - name: kubevirt-cr
       version: "1.0.0-alpha.0"
       appVersion: "1.0.0-alpha.0"
@@ -3644,14 +3700,6 @@ entries:
         - kubevirt-cr-1.0.0-rc.1.tgz
       created: "2026-03-13T19:15:06Z"
     - name: kubevirt-cr
-      version: "1.0.0"
-      appVersion: "1.0.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "c2c9cb1a1a5c6749e44a1b3a63ae5b4ee143720c919d071be4e6aa22a615b86e"
-      urls:
-        - kubevirt-cr-1.0.0.tgz
-      created: "2026-03-13T19:15:07Z"
-    - name: kubevirt-cr
       version: "1.0.1"
       appVersion: "1.0.1"
       description: KubeVirt kubevirt-cr manifests
@@ -3659,6 +3707,14 @@ entries:
       urls:
         - kubevirt-cr-1.0.1.tgz
       created: "2026-03-13T19:15:10Z"
+    - name: kubevirt-cr
+      version: "1.1.0"
+      appVersion: "1.1.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "71cbd8b475f15a2b646f7a7872d91f7034e8bc1a2a6f86343e2549b5d8352833"
+      urls:
+        - kubevirt-cr-1.1.0.tgz
+      created: "2026-03-13T19:15:15Z"
     - name: kubevirt-cr
       version: "1.1.0-alpha.0"
       appVersion: "1.1.0-alpha.0"
@@ -3684,14 +3740,6 @@ entries:
         - kubevirt-cr-1.1.0-rc.1.tgz
       created: "2026-03-13T19:15:13Z"
     - name: kubevirt-cr
-      version: "1.1.0"
-      appVersion: "1.1.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "71cbd8b475f15a2b646f7a7872d91f7034e8bc1a2a6f86343e2549b5d8352833"
-      urls:
-        - kubevirt-cr-1.1.0.tgz
-      created: "2026-03-13T19:15:15Z"
-    - name: kubevirt-cr
       version: "1.1.1"
       appVersion: "1.1.1"
       description: KubeVirt kubevirt-cr manifests
@@ -3699,6 +3747,14 @@ entries:
       urls:
         - kubevirt-cr-1.1.1.tgz
       created: "2026-03-13T19:15:16Z"
+    - name: kubevirt-cr
+      version: "1.2.0"
+      appVersion: "1.2.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "f08f8ffa3a10766f1659114a74bded4681799662b588bdb400fe4d371bf83ed0"
+      urls:
+        - kubevirt-cr-1.2.0.tgz
+      created: "2026-03-13T19:15:23Z"
     - name: kubevirt-cr
       version: "1.2.0-alpha.0"
       appVersion: "1.2.0-alpha.0"
@@ -3732,14 +3788,6 @@ entries:
         - kubevirt-cr-1.2.0-rc.1.tgz
       created: "2026-03-13T19:15:22Z"
     - name: kubevirt-cr
-      version: "1.2.0"
-      appVersion: "1.2.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "f08f8ffa3a10766f1659114a74bded4681799662b588bdb400fe4d371bf83ed0"
-      urls:
-        - kubevirt-cr-1.2.0.tgz
-      created: "2026-03-13T19:15:23Z"
-    - name: kubevirt-cr
       version: "1.2.1"
       appVersion: "1.2.1"
       description: KubeVirt kubevirt-cr manifests
@@ -3755,6 +3803,14 @@ entries:
       urls:
         - kubevirt-cr-1.2.2.tgz
       created: "2026-03-13T19:15:29Z"
+    - name: kubevirt-cr
+      version: "1.3.0"
+      appVersion: "1.3.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "1aeef6057f482f83d48a67264b5714c67addbd03037ffe757979def1715eaecf"
+      urls:
+        - kubevirt-cr-1.3.0.tgz
+      created: "2026-03-13T19:15:34Z"
     - name: kubevirt-cr
       version: "1.3.0-alpha.0"
       appVersion: "1.3.0-alpha.0"
@@ -3796,14 +3852,6 @@ entries:
         - kubevirt-cr-1.3.0-rc.2.tgz
       created: "2026-03-13T19:15:33Z"
     - name: kubevirt-cr
-      version: "1.3.0"
-      appVersion: "1.3.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "1aeef6057f482f83d48a67264b5714c67addbd03037ffe757979def1715eaecf"
-      urls:
-        - kubevirt-cr-1.3.0.tgz
-      created: "2026-03-13T19:15:34Z"
-    - name: kubevirt-cr
       version: "1.3.1"
       appVersion: "1.3.1"
       description: KubeVirt kubevirt-cr manifests
@@ -3811,6 +3859,14 @@ entries:
       urls:
         - kubevirt-cr-1.3.1.tgz
       created: "2026-03-13T19:15:35Z"
+    - name: kubevirt-cr
+      version: "1.4.0"
+      appVersion: "1.4.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "bed57d87a527aeff2e233c6176e1db127471a121f2da37e25e802d5960e6755f"
+      urls:
+        - kubevirt-cr-1.4.0.tgz
+      created: "2026-03-13T19:15:42Z"
     - name: kubevirt-cr
       version: "1.4.0-alpha.0"
       appVersion: "1.4.0-alpha.0"
@@ -3844,14 +3900,6 @@ entries:
         - kubevirt-cr-1.4.0-rc.2.tgz
       created: "2026-03-13T19:15:41Z"
     - name: kubevirt-cr
-      version: "1.4.0"
-      appVersion: "1.4.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "bed57d87a527aeff2e233c6176e1db127471a121f2da37e25e802d5960e6755f"
-      urls:
-        - kubevirt-cr-1.4.0.tgz
-      created: "2026-03-13T19:15:42Z"
-    - name: kubevirt-cr
       version: "1.4.1"
       appVersion: "1.4.1"
       description: KubeVirt kubevirt-cr manifests
@@ -3859,6 +3907,14 @@ entries:
       urls:
         - kubevirt-cr-1.4.1.tgz
       created: "2026-03-13T19:15:56Z"
+    - name: kubevirt-cr
+      version: "1.5.0"
+      appVersion: "1.5.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "4ca596dee3d0e809753ad860d0dbc16d61dd5aa7489808eccc2f8665f4f997c3"
+      urls:
+        - kubevirt-cr-1.5.0.tgz
+      created: "2026-03-13T19:15:52Z"
     - name: kubevirt-cr
       version: "1.5.0-alpha.0"
       appVersion: "1.5.0-alpha.0"
@@ -3900,14 +3956,6 @@ entries:
         - kubevirt-cr-1.5.0-rc.2.tgz
       created: "2026-03-13T19:15:50Z"
     - name: kubevirt-cr
-      version: "1.5.0"
-      appVersion: "1.5.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "4ca596dee3d0e809753ad860d0dbc16d61dd5aa7489808eccc2f8665f4f997c3"
-      urls:
-        - kubevirt-cr-1.5.0.tgz
-      created: "2026-03-13T19:15:52Z"
-    - name: kubevirt-cr
       version: "1.5.1"
       appVersion: "1.5.1"
       description: KubeVirt kubevirt-cr manifests
@@ -3931,6 +3979,14 @@ entries:
       urls:
         - kubevirt-cr-1.5.3.tgz
       created: "2026-03-13T19:16:10Z"
+    - name: kubevirt-cr
+      version: "1.6.0"
+      appVersion: "1.6.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "ebdf89ec54ad1c2f2c737944fe0c3b22c56f91edb542f457e49f8584381b273b"
+      urls:
+        - kubevirt-cr-1.6.0.tgz
+      created: "2026-03-13T19:16:05Z"
     - name: kubevirt-cr
       version: "1.6.0-alpha.0"
       appVersion: "1.6.0-alpha.0"
@@ -3963,14 +4019,6 @@ entries:
       urls:
         - kubevirt-cr-1.6.0-rc.1.tgz
       created: "2026-03-13T19:16:03Z"
-    - name: kubevirt-cr
-      version: "1.6.0"
-      appVersion: "1.6.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "ebdf89ec54ad1c2f2c737944fe0c3b22c56f91edb542f457e49f8584381b273b"
-      urls:
-        - kubevirt-cr-1.6.0.tgz
-      created: "2026-03-13T19:16:05Z"
     - name: kubevirt-cr
       version: "1.6.1"
       appVersion: "1.6.1"
@@ -4020,6 +4068,14 @@ entries:
         - kubevirt-cr-1.6.6.tgz
       created: "2026-06-04T00:44:52Z"
     - name: kubevirt-cr
+      version: "1.7.0"
+      appVersion: "1.7.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "1fef00bb9b8380e19ada0a94224c9e0031c142389a76e93c9134a89773740b4c"
+      urls:
+        - kubevirt-cr-1.7.0.tgz
+      created: "2026-03-13T19:16:18Z"
+    - name: kubevirt-cr
       version: "1.7.0-alpha.0"
       appVersion: "1.7.0-alpha.0"
       description: KubeVirt kubevirt-cr manifests
@@ -4051,14 +4107,6 @@ entries:
       urls:
         - kubevirt-cr-1.7.0-rc.1.tgz
       created: "2026-03-13T19:16:17Z"
-    - name: kubevirt-cr
-      version: "1.7.0"
-      appVersion: "1.7.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "1fef00bb9b8380e19ada0a94224c9e0031c142389a76e93c9134a89773740b4c"
-      urls:
-        - kubevirt-cr-1.7.0.tgz
-      created: "2026-03-13T19:16:18Z"
     - name: kubevirt-cr
       version: "1.7.1"
       appVersion: "1.7.1"
@@ -4092,6 +4140,14 @@ entries:
         - kubevirt-cr-1.7.4.tgz
       created: "2026-06-04T00:44:52Z"
     - name: kubevirt-cr
+      version: "1.8.0"
+      appVersion: "1.8.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "367fde9eb305c978aa85ec4e03bd784f2b6aff0f96905540ec674ec9871fc939"
+      urls:
+        - kubevirt-cr-1.8.0.tgz
+      created: "2026-03-25T01:25:30Z"
+    - name: kubevirt-cr
       version: "1.8.0-alpha.0"
       appVersion: "1.8.0-alpha.0"
       description: KubeVirt kubevirt-cr manifests
@@ -4124,14 +4180,6 @@ entries:
         - kubevirt-cr-1.8.0-rc.1.tgz
       created: "2026-03-23T01:26:59Z"
     - name: kubevirt-cr
-      version: "1.8.0"
-      appVersion: "1.8.0"
-      description: KubeVirt kubevirt-cr manifests
-      digest: "367fde9eb305c978aa85ec4e03bd784f2b6aff0f96905540ec674ec9871fc939"
-      urls:
-        - kubevirt-cr-1.8.0.tgz
-      created: "2026-03-25T01:25:30Z"
-    - name: kubevirt-cr
       version: "1.8.1"
       appVersion: "1.8.1"
       description: KubeVirt kubevirt-cr manifests
@@ -4163,6 +4211,14 @@ entries:
       urls:
         - kubevirt-cr-1.8.4.tgz
       created: "2026-06-17T00:40:49Z"
+    - name: kubevirt-cr
+      version: "1.9.0"
+      appVersion: "1.9.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "36deb94e4d72e0404a0775db1af31a646d10b851d8f4f1dcbc74d782220d080a"
+      urls:
+        - kubevirt-cr-1.9.0.tgz
+      created: "2026-07-31T02:02:40Z"
     - name: kubevirt-cr
       version: "1.9.0-alpha.0"
       appVersion: "1.9.0-alpha.0"
@@ -4204,13 +4260,53 @@ entries:
         - kubevirt-cr-1.9.0-rc.2.tgz
       created: "2026-07-29T01:52:34Z"
     - name: kubevirt-cr
-      version: "1.9.0"
-      appVersion: "1.9.0"
+      version: "1.9.1"
+      appVersion: "1.9.1"
       description: KubeVirt kubevirt-cr manifests
-      digest: "36deb94e4d72e0404a0775db1af31a646d10b851d8f4f1dcbc74d782220d080a"
+      digest: "bac93070d43ac9053be722042b2b816f6d992486b2d2a8d6125c01577b46e1ec"
       urls:
-        - kubevirt-cr-1.9.0.tgz
-      created: "2026-07-31T02:02:40Z"
+        - kubevirt-cr-1.9.1.tgz
+      created: "2026-10-13T04:47:08Z"
+    - name: kubevirt-cr
+      version: "1.10.0"
+      appVersion: "1.10.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "e2c82d30127b5f2bea75352e9b4b70979c8865d8bf459474dc6f45dc082d4fcc"
+      urls:
+        - kubevirt-cr-1.10.0.tgz
+      created: "2026-11-19T05:17:27Z"
+    - name: kubevirt-cr
+      version: "1.10.0-alpha.0"
+      appVersion: "1.10.0-alpha.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "add75828ce0178b8140d9090588015fa3eb80e87f68b4b206f3b265ba51fde7a"
+      urls:
+        - kubevirt-cr-1.10.0-alpha.0.tgz
+      created: "2026-09-05T02:15:00Z"
+    - name: kubevirt-cr
+      version: "1.10.0-beta.0"
+      appVersion: "1.10.0-beta.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "4a0de2059b380462dca81e8ca9f275922c1e0a30b072f58fb8b015005adff4a9"
+      urls:
+        - kubevirt-cr-1.10.0-beta.0.tgz
+      created: "2026-10-14T02:55:07Z"
+    - name: kubevirt-cr
+      version: "1.10.0-rc.0"
+      appVersion: "1.10.0-rc.0"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "f9811502e07c338817ca59cbad04fd55a63d70f348201772950e47fa2f13a0c0"
+      urls:
+        - kubevirt-cr-1.10.0-rc.0.tgz
+      created: "2026-11-03T04:45:49Z"
+    - name: kubevirt-cr
+      version: "1.10.0-rc.1"
+      appVersion: "1.10.0-rc.1"
+      description: KubeVirt kubevirt-cr manifests
+      digest: "e967d55e3f3c1bb0427e401ab3d4c7cc1c8d23d600dda4c70315d119f8f29c18"
+      urls:
+        - kubevirt-cr-1.10.0-rc.1.tgz
+      created: "2026-11-13T04:22:33Z"
   kubevirt-operator:
     - name: kubevirt-operator
       version: "0.12.0"
@@ -4285,14 +4381,6 @@ entries:
         - kubevirt-operator-0.14.0.tgz
       created: "2026-03-13T19:08:37Z"
     - name: kubevirt-operator
-      version: "0.15.0-alpha.0"
-      appVersion: "0.15.0-alpha.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "f1149b8b3560d4d12ddc60fe8b3afa85b83b785add28cf95927a46c4c0039fb0"
-      urls:
-        - kubevirt-operator-0.15.0-alpha.0.tgz
-      created: "2026-03-13T19:08:38Z"
-    - name: kubevirt-operator
       version: "0.15.0"
       appVersion: "0.15.0"
       description: KubeVirt kubevirt-operator manifests
@@ -4301,13 +4389,13 @@ entries:
         - kubevirt-operator-0.15.0.tgz
       created: "2026-03-13T19:08:40Z"
     - name: kubevirt-operator
-      version: "0.16.0-alpha.0"
-      appVersion: "0.16.0-alpha.0"
+      version: "0.15.0-alpha.0"
+      appVersion: "0.15.0-alpha.0"
       description: KubeVirt kubevirt-operator manifests
-      digest: "9c47583de1b9e16383141aab7b0c13a695202b9bae84c81d9171906506648d19"
+      digest: "f1149b8b3560d4d12ddc60fe8b3afa85b83b785add28cf95927a46c4c0039fb0"
       urls:
-        - kubevirt-operator-0.16.0-alpha.0.tgz
-      created: "2026-03-13T19:08:41Z"
+        - kubevirt-operator-0.15.0-alpha.0.tgz
+      created: "2026-03-13T19:08:38Z"
     - name: kubevirt-operator
       version: "0.16.0"
       appVersion: "0.16.0"
@@ -4316,6 +4404,14 @@ entries:
       urls:
         - kubevirt-operator-0.16.0.tgz
       created: "2026-03-13T19:08:42Z"
+    - name: kubevirt-operator
+      version: "0.16.0-alpha.0"
+      appVersion: "0.16.0-alpha.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "9c47583de1b9e16383141aab7b0c13a695202b9bae84c81d9171906506648d19"
+      urls:
+        - kubevirt-operator-0.16.0-alpha.0.tgz
+      created: "2026-03-13T19:08:41Z"
     - name: kubevirt-operator
       version: "0.16.1"
       appVersion: "0.16.1"
@@ -4341,14 +4437,6 @@ entries:
         - kubevirt-operator-0.16.3.tgz
       created: "2026-03-13T19:08:48Z"
     - name: kubevirt-operator
-      version: "0.17.0-alpha.0"
-      appVersion: "0.17.0-alpha.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "a509eb2dc87fc6522def4305917262980ccd15495c2701545e55398b668899db"
-      urls:
-        - kubevirt-operator-0.17.0-alpha.0.tgz
-      created: "2026-03-13T19:08:46Z"
-    - name: kubevirt-operator
       version: "0.17.0"
       appVersion: "0.17.0"
       description: KubeVirt kubevirt-operator manifests
@@ -4356,6 +4444,14 @@ entries:
       urls:
         - kubevirt-operator-0.17.0.tgz
       created: "2026-03-13T19:09:37Z"
+    - name: kubevirt-operator
+      version: "0.17.0-alpha.0"
+      appVersion: "0.17.0-alpha.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "a509eb2dc87fc6522def4305917262980ccd15495c2701545e55398b668899db"
+      urls:
+        - kubevirt-operator-0.17.0-alpha.0.tgz
+      created: "2026-03-13T19:08:46Z"
     - name: kubevirt-operator
       version: "0.17.1"
       appVersion: "0.17.1"
@@ -4405,14 +4501,6 @@ entries:
         - kubevirt-operator-0.18.1.tgz
       created: "2026-03-13T19:09:42Z"
     - name: kubevirt-operator
-      version: "0.19.0-rc.0"
-      appVersion: "0.19.0-rc.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "a30116a4dd3fce3ac1ea905c16b82621d22fa792972cb971e7c17c3ead245275"
-      urls:
-        - kubevirt-operator-0.19.0-rc.0.tgz
-      created: "2026-03-13T19:09:47Z"
-    - name: kubevirt-operator
       version: "0.19.0"
       appVersion: "0.19.0"
       description: KubeVirt kubevirt-operator manifests
@@ -4420,6 +4508,14 @@ entries:
       urls:
         - kubevirt-operator-0.19.0.tgz
       created: "2026-03-13T19:09:48Z"
+    - name: kubevirt-operator
+      version: "0.19.0-rc.0"
+      appVersion: "0.19.0-rc.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "a30116a4dd3fce3ac1ea905c16b82621d22fa792972cb971e7c17c3ead245275"
+      urls:
+        - kubevirt-operator-0.19.0-rc.0.tgz
+      created: "2026-03-13T19:09:47Z"
     - name: kubevirt-operator
       version: "0.20.1"
       appVersion: "0.20.1"
@@ -4541,14 +4637,6 @@ entries:
         - kubevirt-operator-0.24.0.tgz
       created: "2026-03-13T19:10:14Z"
     - name: kubevirt-operator
-      version: "0.25.0-rc.0"
-      appVersion: "0.25.0-rc.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "c955c9b3ec6ce61e87a4522d1dacda7f4cd04ed95b8de8aa5c693d7d7dbc8109"
-      urls:
-        - kubevirt-operator-0.25.0-rc.0.tgz
-      created: "2026-03-13T19:10:15Z"
-    - name: kubevirt-operator
       version: "0.25.0"
       appVersion: "0.25.0"
       description: KubeVirt kubevirt-operator manifests
@@ -4557,13 +4645,13 @@ entries:
         - kubevirt-operator-0.25.0.tgz
       created: "2026-03-13T19:10:18Z"
     - name: kubevirt-operator
-      version: "0.26.0-rc.0"
-      appVersion: "0.26.0-rc.0"
+      version: "0.25.0-rc.0"
+      appVersion: "0.25.0-rc.0"
       description: KubeVirt kubevirt-operator manifests
-      digest: "2b7c4ce445f0cb3f8a8ec09868da3bc953a8d5f5047949304756152e13d63dc6"
+      digest: "c955c9b3ec6ce61e87a4522d1dacda7f4cd04ed95b8de8aa5c693d7d7dbc8109"
       urls:
-        - kubevirt-operator-0.26.0-rc.0.tgz
-      created: "2026-03-13T19:10:21Z"
+        - kubevirt-operator-0.25.0-rc.0.tgz
+      created: "2026-03-13T19:10:15Z"
     - name: kubevirt-operator
       version: "0.26.0"
       appVersion: "0.26.0"
@@ -4572,6 +4660,14 @@ entries:
       urls:
         - kubevirt-operator-0.26.0.tgz
       created: "2026-03-13T19:10:22Z"
+    - name: kubevirt-operator
+      version: "0.26.0-rc.0"
+      appVersion: "0.26.0-rc.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "2b7c4ce445f0cb3f8a8ec09868da3bc953a8d5f5047949304756152e13d63dc6"
+      urls:
+        - kubevirt-operator-0.26.0-rc.0.tgz
+      created: "2026-03-13T19:10:21Z"
     - name: kubevirt-operator
       version: "0.26.1"
       appVersion: "0.26.1"
@@ -4613,6 +4709,14 @@ entries:
         - kubevirt-operator-0.26.5.tgz
       created: "2026-03-13T19:10:37Z"
     - name: kubevirt-operator
+      version: "0.27.0"
+      appVersion: "0.27.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "fcfa6d9b3fea910965bf6d77e9e8347db2aafb7e72c11f4e145bc690beac9dbe"
+      urls:
+        - kubevirt-operator-0.27.0.tgz
+      created: "2026-03-13T19:10:28Z"
+    - name: kubevirt-operator
       version: "0.27.0-rc.0"
       appVersion: "0.27.0-rc.0"
       description: KubeVirt kubevirt-operator manifests
@@ -4621,13 +4725,13 @@ entries:
         - kubevirt-operator-0.27.0-rc.0.tgz
       created: "2026-03-13T19:10:26Z"
     - name: kubevirt-operator
-      version: "0.27.0"
-      appVersion: "0.27.0"
+      version: "0.28.0"
+      appVersion: "0.28.0"
       description: KubeVirt kubevirt-operator manifests
-      digest: "fcfa6d9b3fea910965bf6d77e9e8347db2aafb7e72c11f4e145bc690beac9dbe"
+      digest: "a62316c2ab0bb4292de0c17cbece7156941de7087c86a4f9c12f165d7ca53cce"
       urls:
-        - kubevirt-operator-0.27.0.tgz
-      created: "2026-03-13T19:10:28Z"
+        - kubevirt-operator-0.28.0.tgz
+      created: "2026-03-13T19:10:35Z"
     - name: kubevirt-operator
       version: "0.28.0-rc.0"
       appVersion: "0.28.0-rc.0"
@@ -4653,13 +4757,13 @@ entries:
         - kubevirt-operator-0.28.0-rc.2.tgz
       created: "2026-03-13T19:10:34Z"
     - name: kubevirt-operator
-      version: "0.28.0"
-      appVersion: "0.28.0"
+      version: "0.29.0"
+      appVersion: "0.29.0"
       description: KubeVirt kubevirt-operator manifests
-      digest: "a62316c2ab0bb4292de0c17cbece7156941de7087c86a4f9c12f165d7ca53cce"
+      digest: "2587fcc5db3940f79066f86ca95a6aaaab0b86f0c1eaa4c35a1f33cdfa7d552c"
       urls:
-        - kubevirt-operator-0.28.0.tgz
-      created: "2026-03-13T19:10:35Z"
+        - kubevirt-operator-0.29.0.tgz
+      created: "2026-03-13T19:10:40Z"
     - name: kubevirt-operator
       version: "0.29.0-rc.0"
       appVersion: "0.29.0-rc.0"
@@ -4677,14 +4781,6 @@ entries:
         - kubevirt-operator-0.29.0-rc.1.tgz
       created: "2026-03-13T19:10:39Z"
     - name: kubevirt-operator
-      version: "0.29.0"
-      appVersion: "0.29.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "2587fcc5db3940f79066f86ca95a6aaaab0b86f0c1eaa4c35a1f33cdfa7d552c"
-      urls:
-        - kubevirt-operator-0.29.0.tgz
-      created: "2026-03-13T19:10:40Z"
-    - name: kubevirt-operator
       version: "0.29.2"
       appVersion: "0.29.2"
       description: KubeVirt kubevirt-operator manifests
@@ -4692,6 +4788,14 @@ entries:
       urls:
         - kubevirt-operator-0.29.2.tgz
       created: "2026-03-13T19:10:42Z"
+    - name: kubevirt-operator
+      version: "0.30.0"
+      appVersion: "0.30.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "e16131385a0fb21d076558c8d0aa508d49a4816ed8fa3aa505809bddb2e51a3d"
+      urls:
+        - kubevirt-operator-0.30.0.tgz
+      created: "2026-03-13T19:10:49Z"
     - name: kubevirt-operator
       version: "0.30.0-rc.1"
       appVersion: "0.30.0-rc.1"
@@ -4724,14 +4828,6 @@ entries:
       urls:
         - kubevirt-operator-0.30.0-rc.4.tgz
       created: "2026-03-13T19:10:48Z"
-    - name: kubevirt-operator
-      version: "0.30.0"
-      appVersion: "0.30.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "e16131385a0fb21d076558c8d0aa508d49a4816ed8fa3aa505809bddb2e51a3d"
-      urls:
-        - kubevirt-operator-0.30.0.tgz
-      created: "2026-03-13T19:10:49Z"
     - name: kubevirt-operator
       version: "0.30.1"
       appVersion: "0.30.1"
@@ -4789,6 +4885,14 @@ entries:
         - kubevirt-operator-0.30.7.tgz
       created: "2026-03-13T19:11:10Z"
     - name: kubevirt-operator
+      version: "0.31.0"
+      appVersion: "0.31.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "f30a8cfe6f17022ada8898372573df2032384c8ed0dd63ffaa6e008208047a82"
+      urls:
+        - kubevirt-operator-0.31.0.tgz
+      created: "2026-03-13T19:10:56Z"
+    - name: kubevirt-operator
       version: "0.31.0-rc.1"
       appVersion: "0.31.0-rc.1"
       description: KubeVirt kubevirt-operator manifests
@@ -4797,13 +4901,13 @@ entries:
         - kubevirt-operator-0.31.0-rc.1.tgz
       created: "2026-03-13T19:10:55Z"
     - name: kubevirt-operator
-      version: "0.31.0"
-      appVersion: "0.31.0"
+      version: "0.32.0"
+      appVersion: "0.32.0"
       description: KubeVirt kubevirt-operator manifests
-      digest: "f30a8cfe6f17022ada8898372573df2032384c8ed0dd63ffaa6e008208047a82"
+      digest: "32c92ef29c7fcc73cee95d752ba595ccb9f61c2001b9a99aab0b866ebcd4e878"
       urls:
-        - kubevirt-operator-0.31.0.tgz
-      created: "2026-03-13T19:10:56Z"
+        - kubevirt-operator-0.32.0.tgz
+      created: "2026-03-13T19:11:01Z"
     - name: kubevirt-operator
       version: "0.32.0-rc.2"
       appVersion: "0.32.0-rc.2"
@@ -4813,13 +4917,13 @@ entries:
         - kubevirt-operator-0.32.0-rc.2.tgz
       created: "2026-03-13T19:11:00Z"
     - name: kubevirt-operator
-      version: "0.32.0"
-      appVersion: "0.32.0"
+      version: "0.33.0"
+      appVersion: "0.33.0"
       description: KubeVirt kubevirt-operator manifests
-      digest: "32c92ef29c7fcc73cee95d752ba595ccb9f61c2001b9a99aab0b866ebcd4e878"
+      digest: "e5a025d62a849dfeed53c080da52ed53cb7b4e210b76f3801c005ef28fc62e86"
       urls:
-        - kubevirt-operator-0.32.0.tgz
-      created: "2026-03-13T19:11:01Z"
+        - kubevirt-operator-0.33.0.tgz
+      created: "2026-03-13T19:11:06Z"
     - name: kubevirt-operator
       version: "0.33.0-rc.0"
       appVersion: "0.33.0-rc.0"
@@ -4837,13 +4941,13 @@ entries:
         - kubevirt-operator-0.33.0-rc.1.tgz
       created: "2026-03-13T19:11:05Z"
     - name: kubevirt-operator
-      version: "0.33.0"
-      appVersion: "0.33.0"
+      version: "0.34.0"
+      appVersion: "0.34.0"
       description: KubeVirt kubevirt-operator manifests
-      digest: "e5a025d62a849dfeed53c080da52ed53cb7b4e210b76f3801c005ef28fc62e86"
+      digest: "c33d6f39694510de4096e337604b75184d6e67c7767a3251230049493a908d24"
       urls:
-        - kubevirt-operator-0.33.0.tgz
-      created: "2026-03-13T19:11:06Z"
+        - kubevirt-operator-0.34.0.tgz
+      created: "2026-03-13T19:11:09Z"
     - name: kubevirt-operator
       version: "0.34.0-rc.0"
       appVersion: "0.34.0-rc.0"
@@ -4852,14 +4956,6 @@ entries:
       urls:
         - kubevirt-operator-0.34.0-rc.0.tgz
       created: "2026-03-13T19:11:07Z"
-    - name: kubevirt-operator
-      version: "0.34.0"
-      appVersion: "0.34.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "c33d6f39694510de4096e337604b75184d6e67c7767a3251230049493a908d24"
-      urls:
-        - kubevirt-operator-0.34.0.tgz
-      created: "2026-03-13T19:11:09Z"
     - name: kubevirt-operator
       version: "0.34.1"
       appVersion: "0.34.1"
@@ -4877,6 +4973,14 @@ entries:
         - kubevirt-operator-0.34.2.tgz
       created: "2026-03-13T19:11:15Z"
     - name: kubevirt-operator
+      version: "0.35.0"
+      appVersion: "0.35.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "50f6f12b0f873a81e1b3cb97c1009c932999329ffed295a9536172d9ed51a259"
+      urls:
+        - kubevirt-operator-0.35.0.tgz
+      created: "2026-03-13T19:11:13Z"
+    - name: kubevirt-operator
       version: "0.35.0-rc.0"
       appVersion: "0.35.0-rc.0"
       description: KubeVirt kubevirt-operator manifests
@@ -4885,13 +4989,13 @@ entries:
         - kubevirt-operator-0.35.0-rc.0.tgz
       created: "2026-03-13T19:11:11Z"
     - name: kubevirt-operator
-      version: "0.35.0"
-      appVersion: "0.35.0"
+      version: "0.36.0"
+      appVersion: "0.36.0"
       description: KubeVirt kubevirt-operator manifests
-      digest: "50f6f12b0f873a81e1b3cb97c1009c932999329ffed295a9536172d9ed51a259"
+      digest: "8b8a885a98bf2e45fe29e608638d222770f99e4e95f3a193b67405f7a12c701e"
       urls:
-        - kubevirt-operator-0.35.0.tgz
-      created: "2026-03-13T19:11:13Z"
+        - kubevirt-operator-0.36.0.tgz
+      created: "2026-03-13T19:11:19Z"
     - name: kubevirt-operator
       version: "0.36.0-rc.0"
       appVersion: "0.36.0-rc.0"
@@ -4908,14 +5012,6 @@ entries:
       urls:
         - kubevirt-operator-0.36.0-rc.1.tgz
       created: "2026-03-13T19:11:18Z"
-    - name: kubevirt-operator
-      version: "0.36.0"
-      appVersion: "0.36.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "8b8a885a98bf2e45fe29e608638d222770f99e4e95f3a193b67405f7a12c701e"
-      urls:
-        - kubevirt-operator-0.36.0.tgz
-      created: "2026-03-13T19:11:19Z"
     - name: kubevirt-operator
       version: "0.36.1"
       appVersion: "0.36.1"
@@ -4941,6 +5037,14 @@ entries:
         - kubevirt-operator-0.36.5.tgz
       created: "2026-03-13T19:12:28Z"
     - name: kubevirt-operator
+      version: "0.37.0"
+      appVersion: "0.37.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "35e640cad1a6f188cfcf3c387c445f6e672bfd2b098c09f5b20d0760068de5b2"
+      urls:
+        - kubevirt-operator-0.37.0.tgz
+      created: "2026-03-13T19:11:23Z"
+    - name: kubevirt-operator
       version: "0.37.0-rc.1"
       appVersion: "0.37.0-rc.1"
       description: KubeVirt kubevirt-operator manifests
@@ -4956,14 +5060,6 @@ entries:
       urls:
         - kubevirt-operator-0.37.0-rc.2.tgz
       created: "2026-03-13T19:11:22Z"
-    - name: kubevirt-operator
-      version: "0.37.0"
-      appVersion: "0.37.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "35e640cad1a6f188cfcf3c387c445f6e672bfd2b098c09f5b20d0760068de5b2"
-      urls:
-        - kubevirt-operator-0.37.0.tgz
-      created: "2026-03-13T19:11:23Z"
     - name: kubevirt-operator
       version: "0.37.1"
       appVersion: "0.37.1"
@@ -5005,6 +5101,14 @@ entries:
         - kubevirt-operator-0.38.1.tgz
       created: "2026-03-13T19:11:31Z"
     - name: kubevirt-operator
+      version: "0.39.0"
+      appVersion: "0.39.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "4d8f4774b7979f2fc02b944b56ef18a05d5185de2e620df76e36e44644d95d75"
+      urls:
+        - kubevirt-operator-0.39.0.tgz
+      created: "2026-03-13T19:11:35Z"
+    - name: kubevirt-operator
       version: "0.39.0-rc.0"
       appVersion: "0.39.0-rc.0"
       description: KubeVirt kubevirt-operator manifests
@@ -5021,14 +5125,6 @@ entries:
         - kubevirt-operator-0.39.0-rc.1.tgz
       created: "2026-03-13T19:11:33Z"
     - name: kubevirt-operator
-      version: "0.39.0"
-      appVersion: "0.39.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "4d8f4774b7979f2fc02b944b56ef18a05d5185de2e620df76e36e44644d95d75"
-      urls:
-        - kubevirt-operator-0.39.0.tgz
-      created: "2026-03-13T19:11:35Z"
-    - name: kubevirt-operator
       version: "0.39.1"
       appVersion: "0.39.1"
       description: KubeVirt kubevirt-operator manifests
@@ -5036,6 +5132,14 @@ entries:
       urls:
         - kubevirt-operator-0.39.1.tgz
       created: "2026-03-13T19:11:37Z"
+    - name: kubevirt-operator
+      version: "0.40.0"
+      appVersion: "0.40.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "7de6ba12656385bf42bc2f5ccfca6da67e2c1c0901be867e1dd7c6b40a3b24a0"
+      urls:
+        - kubevirt-operator-0.40.0.tgz
+      created: "2026-03-13T19:11:42Z"
     - name: kubevirt-operator
       version: "0.40.0-rc.0"
       appVersion: "0.40.0-rc.0"
@@ -5061,14 +5165,6 @@ entries:
         - kubevirt-operator-0.40.0-rc.2.tgz
       created: "2026-03-13T19:11:40Z"
     - name: kubevirt-operator
-      version: "0.40.0"
-      appVersion: "0.40.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "7de6ba12656385bf42bc2f5ccfca6da67e2c1c0901be867e1dd7c6b40a3b24a0"
-      urls:
-        - kubevirt-operator-0.40.0.tgz
-      created: "2026-03-13T19:11:42Z"
-    - name: kubevirt-operator
       version: "0.40.1"
       appVersion: "0.40.1"
       description: KubeVirt kubevirt-operator manifests
@@ -5076,6 +5172,14 @@ entries:
       urls:
         - kubevirt-operator-0.40.1.tgz
       created: "2026-03-13T19:12:14Z"
+    - name: kubevirt-operator
+      version: "0.41.0"
+      appVersion: "0.41.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "6804844f9db761872febe9ff41e69df555135fca85c231b7adada6a83fd114e9"
+      urls:
+        - kubevirt-operator-0.41.0.tgz
+      created: "2026-03-13T19:11:46Z"
     - name: kubevirt-operator
       version: "0.41.0-rc.0"
       appVersion: "0.41.0-rc.0"
@@ -5092,14 +5196,6 @@ entries:
       urls:
         - kubevirt-operator-0.41.0-rc.1.tgz
       created: "2026-03-13T19:11:45Z"
-    - name: kubevirt-operator
-      version: "0.41.0"
-      appVersion: "0.41.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "6804844f9db761872febe9ff41e69df555135fca85c231b7adada6a83fd114e9"
-      urls:
-        - kubevirt-operator-0.41.0.tgz
-      created: "2026-03-13T19:11:46Z"
     - name: kubevirt-operator
       version: "0.41.1"
       appVersion: "0.41.1"
@@ -5149,6 +5245,14 @@ entries:
         - kubevirt-operator-0.42.2.tgz
       created: "2026-03-13T19:12:17Z"
     - name: kubevirt-operator
+      version: "0.43.0"
+      appVersion: "0.43.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "0c1509b949ae91e72cb5282606055b4ca9ce579a259e77dd963018956712e5b4"
+      urls:
+        - kubevirt-operator-0.43.0.tgz
+      created: "2026-03-13T19:11:53Z"
+    - name: kubevirt-operator
       version: "0.43.0-rc.0"
       appVersion: "0.43.0-rc.0"
       description: KubeVirt kubevirt-operator manifests
@@ -5165,13 +5269,13 @@ entries:
         - kubevirt-operator-0.43.0-rc.1.tgz
       created: "2026-03-13T19:11:52Z"
     - name: kubevirt-operator
-      version: "0.43.0"
-      appVersion: "0.43.0"
+      version: "0.43.1"
+      appVersion: "0.43.1"
       description: KubeVirt kubevirt-operator manifests
-      digest: "0c1509b949ae91e72cb5282606055b4ca9ce579a259e77dd963018956712e5b4"
+      digest: "ccdb0bb42e745bfb12c4983c7b760055fed52fc9960298a6ea1fbfd93c2c24a7"
       urls:
-        - kubevirt-operator-0.43.0.tgz
-      created: "2026-03-13T19:11:53Z"
+        - kubevirt-operator-0.43.1.tgz
+      created: "2026-03-13T19:12:18Z"
     - name: kubevirt-operator
       version: "0.43.1-rc.1"
       appVersion: "0.43.1-rc.1"
@@ -5189,13 +5293,13 @@ entries:
         - kubevirt-operator-0.43.1-rc.2.tgz
       created: "2026-03-13T19:11:55Z"
     - name: kubevirt-operator
-      version: "0.43.1"
-      appVersion: "0.43.1"
+      version: "0.44.0"
+      appVersion: "0.44.0"
       description: KubeVirt kubevirt-operator manifests
-      digest: "ccdb0bb42e745bfb12c4983c7b760055fed52fc9960298a6ea1fbfd93c2c24a7"
+      digest: "869706a40e088928060f5a0ab2b4dda9534514fac890c32f49b01ff56b5aca9a"
       urls:
-        - kubevirt-operator-0.43.1.tgz
-      created: "2026-03-13T19:12:18Z"
+        - kubevirt-operator-0.44.0.tgz
+      created: "2026-03-13T19:12:03Z"
     - name: kubevirt-operator
       version: "0.44.0-rc.0"
       appVersion: "0.44.0-rc.0"
@@ -5204,14 +5308,6 @@ entries:
       urls:
         - kubevirt-operator-0.44.0-rc.0.tgz
       created: "2026-03-13T19:12:01Z"
-    - name: kubevirt-operator
-      version: "0.44.0"
-      appVersion: "0.44.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "869706a40e088928060f5a0ab2b4dda9534514fac890c32f49b01ff56b5aca9a"
-      urls:
-        - kubevirt-operator-0.44.0.tgz
-      created: "2026-03-13T19:12:03Z"
     - name: kubevirt-operator
       version: "0.44.1"
       appVersion: "0.44.1"
@@ -5237,14 +5333,6 @@ entries:
         - kubevirt-operator-0.44.3.tgz
       created: "2026-03-13T19:12:19Z"
     - name: kubevirt-operator
-      version: "0.45.0-rc.0"
-      appVersion: "0.45.0-rc.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "3a35a15b6cbf56ed38c110e00b0bd3d8c8848f3ab5ff992ea6ec1f078e2a4d3d"
-      urls:
-        - kubevirt-operator-0.45.0-rc.0.tgz
-      created: "2026-03-13T19:12:07Z"
-    - name: kubevirt-operator
       version: "0.45.0"
       appVersion: "0.45.0"
       description: KubeVirt kubevirt-operator manifests
@@ -5252,6 +5340,14 @@ entries:
       urls:
         - kubevirt-operator-0.45.0.tgz
       created: "2026-03-13T19:12:08Z"
+    - name: kubevirt-operator
+      version: "0.45.0-rc.0"
+      appVersion: "0.45.0-rc.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "3a35a15b6cbf56ed38c110e00b0bd3d8c8848f3ab5ff992ea6ec1f078e2a4d3d"
+      urls:
+        - kubevirt-operator-0.45.0-rc.0.tgz
+      created: "2026-03-13T19:12:07Z"
     - name: kubevirt-operator
       version: "0.45.1"
       appVersion: "0.45.1"
@@ -5261,14 +5357,6 @@ entries:
         - kubevirt-operator-0.45.1.tgz
       created: "2026-03-13T19:12:21Z"
     - name: kubevirt-operator
-      version: "0.46.0-rc.0"
-      appVersion: "0.46.0-rc.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "9f494ffb9baed821df522122933ea457b6ef3d9f789b7d6eda19a6be3d6d6d45"
-      urls:
-        - kubevirt-operator-0.46.0-rc.0.tgz
-      created: "2026-03-13T19:12:10Z"
-    - name: kubevirt-operator
       version: "0.46.0"
       appVersion: "0.46.0"
       description: KubeVirt kubevirt-operator manifests
@@ -5276,6 +5364,14 @@ entries:
       urls:
         - kubevirt-operator-0.46.0.tgz
       created: "2026-03-13T19:12:13Z"
+    - name: kubevirt-operator
+      version: "0.46.0-rc.0"
+      appVersion: "0.46.0-rc.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "9f494ffb9baed821df522122933ea457b6ef3d9f789b7d6eda19a6be3d6d6d45"
+      urls:
+        - kubevirt-operator-0.46.0-rc.0.tgz
+      created: "2026-03-13T19:12:10Z"
     - name: kubevirt-operator
       version: "0.46.1"
       appVersion: "0.46.1"
@@ -5301,14 +5397,6 @@ entries:
         - kubevirt-operator-0.47.1.tgz
       created: "2026-03-13T19:12:25Z"
     - name: kubevirt-operator
-      version: "0.48.0-rc.0"
-      appVersion: "0.48.0-rc.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "4c7d26fc4a38ae774ae0006dcf774b5f0147223025cd23fc6bf6e297a9342f4e"
-      urls:
-        - kubevirt-operator-0.48.0-rc.0.tgz
-      created: "2026-03-13T19:12:26Z"
-    - name: kubevirt-operator
       version: "0.48.0"
       appVersion: "0.48.0"
       description: KubeVirt kubevirt-operator manifests
@@ -5316,6 +5404,14 @@ entries:
       urls:
         - kubevirt-operator-0.48.0.tgz
       created: "2026-03-13T19:12:29Z"
+    - name: kubevirt-operator
+      version: "0.48.0-rc.0"
+      appVersion: "0.48.0-rc.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "4c7d26fc4a38ae774ae0006dcf774b5f0147223025cd23fc6bf6e297a9342f4e"
+      urls:
+        - kubevirt-operator-0.48.0-rc.0.tgz
+      created: "2026-03-13T19:12:26Z"
     - name: kubevirt-operator
       version: "0.48.1"
       appVersion: "0.48.1"
@@ -5325,14 +5421,6 @@ entries:
         - kubevirt-operator-0.48.1.tgz
       created: "2026-03-13T19:12:30Z"
     - name: kubevirt-operator
-      version: "0.49.0-rc.0"
-      appVersion: "0.49.0-rc.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "f1b1c9ef85a34b6526ce192ccc97264b25aed52ca662378809d838c8b4b0bb10"
-      urls:
-        - kubevirt-operator-0.49.0-rc.0.tgz
-      created: "2026-03-13T19:12:32Z"
-    - name: kubevirt-operator
       version: "0.49.0"
       appVersion: "0.49.0"
       description: KubeVirt kubevirt-operator manifests
@@ -5340,6 +5428,14 @@ entries:
       urls:
         - kubevirt-operator-0.49.0.tgz
       created: "2026-03-13T19:12:33Z"
+    - name: kubevirt-operator
+      version: "0.49.0-rc.0"
+      appVersion: "0.49.0-rc.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "f1b1c9ef85a34b6526ce192ccc97264b25aed52ca662378809d838c8b4b0bb10"
+      urls:
+        - kubevirt-operator-0.49.0-rc.0.tgz
+      created: "2026-03-13T19:12:32Z"
     - name: kubevirt-operator
       version: "0.49.1"
       appVersion: "0.49.1"
@@ -5349,14 +5445,6 @@ entries:
         - kubevirt-operator-0.49.1.tgz
       created: "2026-03-13T19:14:32Z"
     - name: kubevirt-operator
-      version: "0.50.0-rc.0"
-      appVersion: "0.50.0-rc.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "774657d79b7ef1e8b55dd19863901235ca377db83999431f32e19d9ee212c1c2"
-      urls:
-        - kubevirt-operator-0.50.0-rc.0.tgz
-      created: "2026-03-13T19:12:35Z"
-    - name: kubevirt-operator
       version: "0.50.0"
       appVersion: "0.50.0"
       description: KubeVirt kubevirt-operator manifests
@@ -5365,13 +5453,13 @@ entries:
         - kubevirt-operator-0.50.0.tgz
       created: "2026-03-13T19:12:36Z"
     - name: kubevirt-operator
-      version: "0.51.0-rc.0"
-      appVersion: "0.51.0-rc.0"
+      version: "0.50.0-rc.0"
+      appVersion: "0.50.0-rc.0"
       description: KubeVirt kubevirt-operator manifests
-      digest: "41d009ca4a44fb0d8808bc4613f8f4a56397b2a578ba3119fef4f9cda772a2f2"
+      digest: "774657d79b7ef1e8b55dd19863901235ca377db83999431f32e19d9ee212c1c2"
       urls:
-        - kubevirt-operator-0.51.0-rc.0.tgz
-      created: "2026-03-13T19:12:37Z"
+        - kubevirt-operator-0.50.0-rc.0.tgz
+      created: "2026-03-13T19:12:35Z"
     - name: kubevirt-operator
       version: "0.51.0"
       appVersion: "0.51.0"
@@ -5381,13 +5469,13 @@ entries:
         - kubevirt-operator-0.51.0.tgz
       created: "2026-03-13T19:12:39Z"
     - name: kubevirt-operator
-      version: "0.52.0-rc.0"
-      appVersion: "0.52.0-rc.0"
+      version: "0.51.0-rc.0"
+      appVersion: "0.51.0-rc.0"
       description: KubeVirt kubevirt-operator manifests
-      digest: "8b026ac9d9cd3e3ae1aef1d59352467f302a6dd9d44391e2f5b4354ef16338a5"
+      digest: "41d009ca4a44fb0d8808bc4613f8f4a56397b2a578ba3119fef4f9cda772a2f2"
       urls:
-        - kubevirt-operator-0.52.0-rc.0.tgz
-      created: "2026-03-13T19:12:40Z"
+        - kubevirt-operator-0.51.0-rc.0.tgz
+      created: "2026-03-13T19:12:37Z"
     - name: kubevirt-operator
       version: "0.52.0"
       appVersion: "0.52.0"
@@ -5397,13 +5485,13 @@ entries:
         - kubevirt-operator-0.52.0.tgz
       created: "2026-03-13T19:14:14Z"
     - name: kubevirt-operator
-      version: "0.53.0-rc.0"
-      appVersion: "0.53.0-rc.0"
+      version: "0.52.0-rc.0"
+      appVersion: "0.52.0-rc.0"
       description: KubeVirt kubevirt-operator manifests
-      digest: "2baab5d118f5d32646be4ab05c68ce705b04a3b6c1dada105ed5eeabdccd81d5"
+      digest: "8b026ac9d9cd3e3ae1aef1d59352467f302a6dd9d44391e2f5b4354ef16338a5"
       urls:
-        - kubevirt-operator-0.53.0-rc.0.tgz
-      created: "2026-03-13T19:14:15Z"
+        - kubevirt-operator-0.52.0-rc.0.tgz
+      created: "2026-03-13T19:12:40Z"
     - name: kubevirt-operator
       version: "0.53.0"
       appVersion: "0.53.0"
@@ -5412,6 +5500,14 @@ entries:
       urls:
         - kubevirt-operator-0.53.0.tgz
       created: "2026-03-13T19:14:17Z"
+    - name: kubevirt-operator
+      version: "0.53.0-rc.0"
+      appVersion: "0.53.0-rc.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "2baab5d118f5d32646be4ab05c68ce705b04a3b6c1dada105ed5eeabdccd81d5"
+      urls:
+        - kubevirt-operator-0.53.0-rc.0.tgz
+      created: "2026-03-13T19:14:15Z"
     - name: kubevirt-operator
       version: "0.53.1"
       appVersion: "0.53.1"
@@ -5429,14 +5525,6 @@ entries:
         - kubevirt-operator-0.53.2.tgz
       created: "2026-03-13T19:14:22Z"
     - name: kubevirt-operator
-      version: "0.54.0-rc.0"
-      appVersion: "0.54.0-rc.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "bef67ab4759121bf07d5fa0b96f94b4af19d63ac4fe4eca7689a501739951bc4"
-      urls:
-        - kubevirt-operator-0.54.0-rc.0.tgz
-      created: "2026-03-13T19:14:19Z"
-    - name: kubevirt-operator
       version: "0.54.0"
       appVersion: "0.54.0"
       description: KubeVirt kubevirt-operator manifests
@@ -5445,13 +5533,13 @@ entries:
         - kubevirt-operator-0.54.0.tgz
       created: "2026-03-13T19:14:21Z"
     - name: kubevirt-operator
-      version: "0.55.0-rc.0"
-      appVersion: "0.55.0-rc.0"
+      version: "0.54.0-rc.0"
+      appVersion: "0.54.0-rc.0"
       description: KubeVirt kubevirt-operator manifests
-      digest: "7749d754569f12410efbac3978cab1801e37056b98ed432b2a8052d658742d8e"
+      digest: "bef67ab4759121bf07d5fa0b96f94b4af19d63ac4fe4eca7689a501739951bc4"
       urls:
-        - kubevirt-operator-0.55.0-rc.0.tgz
-      created: "2026-03-13T19:14:24Z"
+        - kubevirt-operator-0.54.0-rc.0.tgz
+      created: "2026-03-13T19:14:19Z"
     - name: kubevirt-operator
       version: "0.55.0"
       appVersion: "0.55.0"
@@ -5460,6 +5548,14 @@ entries:
       urls:
         - kubevirt-operator-0.55.0.tgz
       created: "2026-03-13T19:14:25Z"
+    - name: kubevirt-operator
+      version: "0.55.0-rc.0"
+      appVersion: "0.55.0-rc.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "7749d754569f12410efbac3978cab1801e37056b98ed432b2a8052d658742d8e"
+      urls:
+        - kubevirt-operator-0.55.0-rc.0.tgz
+      created: "2026-03-13T19:14:24Z"
     - name: kubevirt-operator
       version: "0.55.1"
       appVersion: "0.55.1"
@@ -5477,6 +5573,14 @@ entries:
         - kubevirt-operator-0.55.2.tgz
       created: "2026-03-13T19:14:40Z"
     - name: kubevirt-operator
+      version: "0.56.0"
+      appVersion: "0.56.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "bdf561b66ec828ce9644a107612bd35700120ae5ce84b7be0d622adb98c76c9e"
+      urls:
+        - kubevirt-operator-0.56.0.tgz
+      created: "2026-03-13T19:14:31Z"
+    - name: kubevirt-operator
       version: "0.56.0-rc.0"
       appVersion: "0.56.0-rc.0"
       description: KubeVirt kubevirt-operator manifests
@@ -5493,14 +5597,6 @@ entries:
         - kubevirt-operator-0.56.0-rc.1.tgz
       created: "2026-03-13T19:14:29Z"
     - name: kubevirt-operator
-      version: "0.56.0"
-      appVersion: "0.56.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "bdf561b66ec828ce9644a107612bd35700120ae5ce84b7be0d622adb98c76c9e"
-      urls:
-        - kubevirt-operator-0.56.0.tgz
-      created: "2026-03-13T19:14:31Z"
-    - name: kubevirt-operator
       version: "0.56.1"
       appVersion: "0.56.1"
       description: KubeVirt kubevirt-operator manifests
@@ -5508,14 +5604,6 @@ entries:
       urls:
         - kubevirt-operator-0.56.1.tgz
       created: "2026-03-13T19:14:37Z"
-    - name: kubevirt-operator
-      version: "0.57.0-rc.0"
-      appVersion: "0.57.0-rc.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "63ffe332bfb345b8252516ea9c4669acffe868078f65ceba92fc411ac8e53794"
-      urls:
-        - kubevirt-operator-0.57.0-rc.0.tgz
-      created: "2026-03-13T19:14:34Z"
     - name: kubevirt-operator
       version: "0.57.0"
       appVersion: "0.57.0"
@@ -5525,6 +5613,14 @@ entries:
         - kubevirt-operator-0.57.0.tgz
       created: "2026-03-13T19:14:35Z"
     - name: kubevirt-operator
+      version: "0.57.0-rc.0"
+      appVersion: "0.57.0-rc.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "63ffe332bfb345b8252516ea9c4669acffe868078f65ceba92fc411ac8e53794"
+      urls:
+        - kubevirt-operator-0.57.0-rc.0.tgz
+      created: "2026-03-13T19:14:34Z"
+    - name: kubevirt-operator
       version: "0.57.1"
       appVersion: "0.57.1"
       description: KubeVirt kubevirt-operator manifests
@@ -5533,14 +5629,6 @@ entries:
         - kubevirt-operator-0.57.1.tgz
       created: "2026-03-13T19:14:38Z"
     - name: kubevirt-operator
-      version: "0.58.0-rc.0"
-      appVersion: "0.58.0-rc.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "1cd7235ab753e96195503109404a920fd41350f8d1085c527da7a24ae6225a52"
-      urls:
-        - kubevirt-operator-0.58.0-rc.0.tgz
-      created: "2026-03-13T19:14:41Z"
-    - name: kubevirt-operator
       version: "0.58.0"
       appVersion: "0.58.0"
       description: KubeVirt kubevirt-operator manifests
@@ -5548,6 +5636,14 @@ entries:
       urls:
         - kubevirt-operator-0.58.0.tgz
       created: "2026-03-13T19:14:43Z"
+    - name: kubevirt-operator
+      version: "0.58.0-rc.0"
+      appVersion: "0.58.0-rc.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "1cd7235ab753e96195503109404a920fd41350f8d1085c527da7a24ae6225a52"
+      urls:
+        - kubevirt-operator-0.58.0-rc.0.tgz
+      created: "2026-03-13T19:14:41Z"
     - name: kubevirt-operator
       version: "0.58.1"
       appVersion: "0.58.1"
@@ -5564,6 +5660,14 @@ entries:
       urls:
         - kubevirt-operator-0.58.2.tgz
       created: "2026-03-13T19:15:00Z"
+    - name: kubevirt-operator
+      version: "0.59.0"
+      appVersion: "0.59.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "8ca23452027519f0a4fb8cb559a590305b724369ca593a84ee7576b9fd4afdb6"
+      urls:
+        - kubevirt-operator-0.59.0.tgz
+      created: "2026-03-13T19:14:52Z"
     - name: kubevirt-operator
       version: "0.59.0-alpha.0"
       appVersion: "0.59.0-alpha.0"
@@ -5605,14 +5709,6 @@ entries:
         - kubevirt-operator-0.59.0-rc.2.tgz
       created: "2026-03-13T19:14:51Z"
     - name: kubevirt-operator
-      version: "0.59.0"
-      appVersion: "0.59.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "8ca23452027519f0a4fb8cb559a590305b724369ca593a84ee7576b9fd4afdb6"
-      urls:
-        - kubevirt-operator-0.59.0.tgz
-      created: "2026-03-13T19:14:52Z"
-    - name: kubevirt-operator
       version: "0.59.1"
       appVersion: "0.59.1"
       description: KubeVirt kubevirt-operator manifests
@@ -5636,6 +5732,14 @@ entries:
       urls:
         - kubevirt-operator-0.60.0-alpha.0.tgz
       created: "2026-03-13T19:14:54Z"
+    - name: kubevirt-operator
+      version: "1.0.0"
+      appVersion: "1.0.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "fa3d431064ccbacdf41d5fa23d6d76fbee20c2b6a06237c2d1019374455a26cc"
+      urls:
+        - kubevirt-operator-1.0.0.tgz
+      created: "2026-03-13T19:15:07Z"
     - name: kubevirt-operator
       version: "1.0.0-alpha.0"
       appVersion: "1.0.0-alpha.0"
@@ -5669,14 +5773,6 @@ entries:
         - kubevirt-operator-1.0.0-rc.1.tgz
       created: "2026-03-13T19:15:06Z"
     - name: kubevirt-operator
-      version: "1.0.0"
-      appVersion: "1.0.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "fa3d431064ccbacdf41d5fa23d6d76fbee20c2b6a06237c2d1019374455a26cc"
-      urls:
-        - kubevirt-operator-1.0.0.tgz
-      created: "2026-03-13T19:15:07Z"
-    - name: kubevirt-operator
       version: "1.0.1"
       appVersion: "1.0.1"
       description: KubeVirt kubevirt-operator manifests
@@ -5684,6 +5780,14 @@ entries:
       urls:
         - kubevirt-operator-1.0.1.tgz
       created: "2026-03-13T19:15:10Z"
+    - name: kubevirt-operator
+      version: "1.1.0"
+      appVersion: "1.1.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "c22353387032e9e4d0ec94cfdb5660dbf1440d5dcb943616061017f7f6e149c9"
+      urls:
+        - kubevirt-operator-1.1.0.tgz
+      created: "2026-03-13T19:15:15Z"
     - name: kubevirt-operator
       version: "1.1.0-alpha.0"
       appVersion: "1.1.0-alpha.0"
@@ -5709,14 +5813,6 @@ entries:
         - kubevirt-operator-1.1.0-rc.1.tgz
       created: "2026-03-13T19:15:13Z"
     - name: kubevirt-operator
-      version: "1.1.0"
-      appVersion: "1.1.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "c22353387032e9e4d0ec94cfdb5660dbf1440d5dcb943616061017f7f6e149c9"
-      urls:
-        - kubevirt-operator-1.1.0.tgz
-      created: "2026-03-13T19:15:15Z"
-    - name: kubevirt-operator
       version: "1.1.1"
       appVersion: "1.1.1"
       description: KubeVirt kubevirt-operator manifests
@@ -5724,6 +5820,14 @@ entries:
       urls:
         - kubevirt-operator-1.1.1.tgz
       created: "2026-03-13T19:15:16Z"
+    - name: kubevirt-operator
+      version: "1.2.0"
+      appVersion: "1.2.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "b18ef1809264ea85d6b84e938b845f5cc4e7f259fa529f26737a8d493612a5da"
+      urls:
+        - kubevirt-operator-1.2.0.tgz
+      created: "2026-03-13T19:15:23Z"
     - name: kubevirt-operator
       version: "1.2.0-alpha.0"
       appVersion: "1.2.0-alpha.0"
@@ -5757,14 +5861,6 @@ entries:
         - kubevirt-operator-1.2.0-rc.1.tgz
       created: "2026-03-13T19:15:22Z"
     - name: kubevirt-operator
-      version: "1.2.0"
-      appVersion: "1.2.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "b18ef1809264ea85d6b84e938b845f5cc4e7f259fa529f26737a8d493612a5da"
-      urls:
-        - kubevirt-operator-1.2.0.tgz
-      created: "2026-03-13T19:15:23Z"
-    - name: kubevirt-operator
       version: "1.2.1"
       appVersion: "1.2.1"
       description: KubeVirt kubevirt-operator manifests
@@ -5780,6 +5876,14 @@ entries:
       urls:
         - kubevirt-operator-1.2.2.tgz
       created: "2026-03-13T19:15:29Z"
+    - name: kubevirt-operator
+      version: "1.3.0"
+      appVersion: "1.3.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "babf5748801428f449da576508e9a3b8e6004b0a630e0e8a2bdd13588fed51b3"
+      urls:
+        - kubevirt-operator-1.3.0.tgz
+      created: "2026-03-13T19:15:34Z"
     - name: kubevirt-operator
       version: "1.3.0-alpha.0"
       appVersion: "1.3.0-alpha.0"
@@ -5821,14 +5925,6 @@ entries:
         - kubevirt-operator-1.3.0-rc.2.tgz
       created: "2026-03-13T19:15:33Z"
     - name: kubevirt-operator
-      version: "1.3.0"
-      appVersion: "1.3.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "babf5748801428f449da576508e9a3b8e6004b0a630e0e8a2bdd13588fed51b3"
-      urls:
-        - kubevirt-operator-1.3.0.tgz
-      created: "2026-03-13T19:15:34Z"
-    - name: kubevirt-operator
       version: "1.3.1"
       appVersion: "1.3.1"
       description: KubeVirt kubevirt-operator manifests
@@ -5836,6 +5932,14 @@ entries:
       urls:
         - kubevirt-operator-1.3.1.tgz
       created: "2026-03-13T19:15:35Z"
+    - name: kubevirt-operator
+      version: "1.4.0"
+      appVersion: "1.4.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "67a9f54fb5271133d4c153ef3de14c135c97518a9c1e1d946dcaaf50753be7e3"
+      urls:
+        - kubevirt-operator-1.4.0.tgz
+      created: "2026-03-13T19:15:42Z"
     - name: kubevirt-operator
       version: "1.4.0-alpha.0"
       appVersion: "1.4.0-alpha.0"
@@ -5869,14 +5973,6 @@ entries:
         - kubevirt-operator-1.4.0-rc.2.tgz
       created: "2026-03-13T19:15:41Z"
     - name: kubevirt-operator
-      version: "1.4.0"
-      appVersion: "1.4.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "67a9f54fb5271133d4c153ef3de14c135c97518a9c1e1d946dcaaf50753be7e3"
-      urls:
-        - kubevirt-operator-1.4.0.tgz
-      created: "2026-03-13T19:15:42Z"
-    - name: kubevirt-operator
       version: "1.4.1"
       appVersion: "1.4.1"
       description: KubeVirt kubevirt-operator manifests
@@ -5884,6 +5980,14 @@ entries:
       urls:
         - kubevirt-operator-1.4.1.tgz
       created: "2026-03-13T19:15:56Z"
+    - name: kubevirt-operator
+      version: "1.5.0"
+      appVersion: "1.5.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "27657ae1f8ec2a847fdfe2a076353c89a6c1f906234b2a0598350996df88911f"
+      urls:
+        - kubevirt-operator-1.5.0.tgz
+      created: "2026-03-13T19:15:52Z"
     - name: kubevirt-operator
       version: "1.5.0-alpha.0"
       appVersion: "1.5.0-alpha.0"
@@ -5925,14 +6029,6 @@ entries:
         - kubevirt-operator-1.5.0-rc.2.tgz
       created: "2026-03-13T19:15:50Z"
     - name: kubevirt-operator
-      version: "1.5.0"
-      appVersion: "1.5.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "27657ae1f8ec2a847fdfe2a076353c89a6c1f906234b2a0598350996df88911f"
-      urls:
-        - kubevirt-operator-1.5.0.tgz
-      created: "2026-03-13T19:15:52Z"
-    - name: kubevirt-operator
       version: "1.5.1"
       appVersion: "1.5.1"
       description: KubeVirt kubevirt-operator manifests
@@ -5956,6 +6052,14 @@ entries:
       urls:
         - kubevirt-operator-1.5.3.tgz
       created: "2026-03-13T19:16:10Z"
+    - name: kubevirt-operator
+      version: "1.6.0"
+      appVersion: "1.6.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "557ce01108ce95334ffce30e691cb03e2377d258e0ce7f353c7570bb4155a67c"
+      urls:
+        - kubevirt-operator-1.6.0.tgz
+      created: "2026-03-13T19:16:05Z"
     - name: kubevirt-operator
       version: "1.6.0-alpha.0"
       appVersion: "1.6.0-alpha.0"
@@ -5988,14 +6092,6 @@ entries:
       urls:
         - kubevirt-operator-1.6.0-rc.1.tgz
       created: "2026-03-13T19:16:03Z"
-    - name: kubevirt-operator
-      version: "1.6.0"
-      appVersion: "1.6.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "557ce01108ce95334ffce30e691cb03e2377d258e0ce7f353c7570bb4155a67c"
-      urls:
-        - kubevirt-operator-1.6.0.tgz
-      created: "2026-03-13T19:16:05Z"
     - name: kubevirt-operator
       version: "1.6.1"
       appVersion: "1.6.1"
@@ -6045,6 +6141,14 @@ entries:
         - kubevirt-operator-1.6.6.tgz
       created: "2026-06-04T00:44:52Z"
     - name: kubevirt-operator
+      version: "1.7.0"
+      appVersion: "1.7.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "6133134ed3c8642d8638dc5cf765dc05d14f535514add68cda3f502c0565f090"
+      urls:
+        - kubevirt-operator-1.7.0.tgz
+      created: "2026-03-13T19:16:18Z"
+    - name: kubevirt-operator
       version: "1.7.0-alpha.0"
       appVersion: "1.7.0-alpha.0"
       description: KubeVirt kubevirt-operator manifests
@@ -6076,14 +6180,6 @@ entries:
       urls:
         - kubevirt-operator-1.7.0-rc.1.tgz
       created: "2026-03-13T19:16:17Z"
-    - name: kubevirt-operator
-      version: "1.7.0"
-      appVersion: "1.7.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "6133134ed3c8642d8638dc5cf765dc05d14f535514add68cda3f502c0565f090"
-      urls:
-        - kubevirt-operator-1.7.0.tgz
-      created: "2026-03-13T19:16:18Z"
     - name: kubevirt-operator
       version: "1.7.1"
       appVersion: "1.7.1"
@@ -6117,6 +6213,14 @@ entries:
         - kubevirt-operator-1.7.4.tgz
       created: "2026-06-04T00:44:52Z"
     - name: kubevirt-operator
+      version: "1.8.0"
+      appVersion: "1.8.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "9eb8bf354f8c4bee443c8784bb972b2bde1c37389b9f19d21c1cd8f7b0888cf9"
+      urls:
+        - kubevirt-operator-1.8.0.tgz
+      created: "2026-03-25T01:25:30Z"
+    - name: kubevirt-operator
       version: "1.8.0-alpha.0"
       appVersion: "1.8.0-alpha.0"
       description: KubeVirt kubevirt-operator manifests
@@ -6149,14 +6253,6 @@ entries:
         - kubevirt-operator-1.8.0-rc.1.tgz
       created: "2026-03-23T01:26:59Z"
     - name: kubevirt-operator
-      version: "1.8.0"
-      appVersion: "1.8.0"
-      description: KubeVirt kubevirt-operator manifests
-      digest: "9eb8bf354f8c4bee443c8784bb972b2bde1c37389b9f19d21c1cd8f7b0888cf9"
-      urls:
-        - kubevirt-operator-1.8.0.tgz
-      created: "2026-03-25T01:25:30Z"
-    - name: kubevirt-operator
       version: "1.8.1"
       appVersion: "1.8.1"
       description: KubeVirt kubevirt-operator manifests
@@ -6188,6 +6284,14 @@ entries:
       urls:
         - kubevirt-operator-1.8.4.tgz
       created: "2026-06-17T00:40:49Z"
+    - name: kubevirt-operator
+      version: "1.9.0"
+      appVersion: "1.9.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "2ae2dc2d23dbf39d4e0279ea9645e494b071c4bc23d91b5eb45f2e308b5113cb"
+      urls:
+        - kubevirt-operator-1.9.0.tgz
+      created: "2026-07-31T02:02:40Z"
     - name: kubevirt-operator
       version: "1.9.0-alpha.0"
       appVersion: "1.9.0-alpha.0"
@@ -6229,11 +6333,51 @@ entries:
         - kubevirt-operator-1.9.0-rc.2.tgz
       created: "2026-07-29T01:52:34Z"
     - name: kubevirt-operator
-      version: "1.9.0"
-      appVersion: "1.9.0"
+      version: "1.9.1"
+      appVersion: "1.9.1"
       description: KubeVirt kubevirt-operator manifests
-      digest: "2ae2dc2d23dbf39d4e0279ea9645e494b071c4bc23d91b5eb45f2e308b5113cb"
+      digest: "a166acc0c074f9fdefed8fe337bc0de727aa0f143be204d9d0a8e90c0850137a"
       urls:
-        - kubevirt-operator-1.9.0.tgz
-      created: "2026-07-31T02:02:40Z"
-generated: "2026-08-26T23:38:20Z"
+        - kubevirt-operator-1.9.1.tgz
+      created: "2026-10-13T04:47:08Z"
+    - name: kubevirt-operator
+      version: "1.10.0"
+      appVersion: "1.10.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "f0cecb80711668db9133e7ccf5e1bdf6a3947a8c10bbf42d5c584c126eab3f98"
+      urls:
+        - kubevirt-operator-1.10.0.tgz
+      created: "2026-11-19T05:17:27Z"
+    - name: kubevirt-operator
+      version: "1.10.0-alpha.0"
+      appVersion: "1.10.0-alpha.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "19a7c46afe4d27f4530a88b0c91c9e4b7cee692edc0780aa4f443600d2076803"
+      urls:
+        - kubevirt-operator-1.10.0-alpha.0.tgz
+      created: "2026-09-05T02:15:00Z"
+    - name: kubevirt-operator
+      version: "1.10.0-beta.0"
+      appVersion: "1.10.0-beta.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "940ea2ec2b9975566669df820f8ba62a0614ce0e7afcb88f3a597a960ee8564a"
+      urls:
+        - kubevirt-operator-1.10.0-beta.0.tgz
+      created: "2026-10-14T02:55:07Z"
+    - name: kubevirt-operator
+      version: "1.10.0-rc.0"
+      appVersion: "1.10.0-rc.0"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "ec94f8aecb4c0496a2cd98e3a862269a5e6072b6449fd528242c88df2e1a8451"
+      urls:
+        - kubevirt-operator-1.10.0-rc.0.tgz
+      created: "2026-11-03T04:45:49Z"
+    - name: kubevirt-operator
+      version: "1.10.0-rc.1"
+      appVersion: "1.10.0-rc.1"
+      description: KubeVirt kubevirt-operator manifests
+      digest: "274e6e0bd182389036e27af8b9ed6567c6b257ade696fd8650ce454f9a389091"
+      urls:
+        - kubevirt-operator-1.10.0-rc.1.tgz
+      created: "2026-11-13T04:22:33Z"
+generated: "2026-12-04T17:10:02Z"

@@ -1,0 +1,138 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Reconcile the published Helm repo on gh-pages against this repo's chart tags.
+#
+# Any v*/cdi-v* tag whose charts are absent from the published index.yaml gets
+# packaged and added; packages already on the branch are reused byte-for-byte,
+# so their digests never move and the index only ever grows. Nothing missing
+# means no commit, so this is safe (and cheap) to run on every sync — a tag
+# that gets missed for any reason is picked up by the next run rather than
+# silently staying unpublished.
+#
+# Usage: bin/publish [--push]
+
+PUSH=false
+case "${1:-}" in
+  --push) PUSH=true ;;
+  "") ;;
+  *) echo "Usage: bin/publish [--push]" >&2; exit 1 ;;
+esac
+
+for cmd in git helm yq; do
+  command -v "$cmd" > /dev/null || { echo "Error: ${cmd} not found" >&2; exit 1; }
+done
+
+BRANCH="gh-pages"
+ROOT=$(git rev-parse --show-toplevel)
+
+WORKTREE=$(mktemp -d); rmdir "$WORKTREE"
+STAGE=$(mktemp -d)
+cleanup() {
+  git -C "$ROOT" worktree remove --force "$WORKTREE" 2> /dev/null || true
+  rm -rf "$WORKTREE" "$STAGE"
+}
+trap cleanup EXIT
+
+# always publish on top of the remote tip; a stale local branch would either
+# clobber newer packages or fail the push
+git -C "$ROOT" fetch --quiet --tags origin "$BRANCH" 2> /dev/null || true
+
+if git -C "$ROOT" show-ref --verify --quiet "refs/remotes/origin/${BRANCH}"; then
+  BASE="origin/${BRANCH}"
+elif git -C "$ROOT" show-ref --verify --quiet "refs/heads/${BRANCH}"; then
+  BASE="$BRANCH"
+else
+  echo "Error: no ${BRANCH} branch locally or on origin. Run bin/create-orphan-branch ${BRANCH}" >&2
+  exit 1
+fi
+
+git -C "$ROOT" worktree add --quiet --detach "$WORKTREE" "$BASE"
+echo "publishing onto ${BRANCH} @ $(git -C "$WORKTREE" rev-parse --short HEAD) (${BASE})"
+
+# chart/version pairs already in the published index
+PUBLISHED="${STAGE}/published.txt"
+: > "$PUBLISHED"
+if [[ -f "${WORKTREE}/index.yaml" ]]; then
+  yq -r '.entries | to_entries | .[] | .key as $c | .value[] | $c + " " + .version' \
+    "${WORKTREE}/index.yaml" > "$PUBLISHED"
+fi
+echo "published: $(wc -l < "$PUBLISHED") chart versions"
+
+ADDED=()
+ABSENT=0
+
+for tag in $(git -C "$ROOT" tag -l 'v*' 'cdi-v*' | sort -V); do
+  # each tag carries both chart families in-tree, so only ever package its own
+  case "$tag" in
+    cdi-v*) version="${tag#cdi-v}"; charts=(cdi-operator cdi-cr) ;;
+    v*)     version="${tag#v}";     charts=(kubevirt-operator kubevirt-cr) ;;
+    *)      continue ;;
+  esac
+
+  for chart in "${charts[@]}"; do
+    grep -qxF "${chart} ${version}" "$PUBLISHED" && continue
+
+    src="${STAGE}/${tag}"
+    mkdir -p "$src"
+    git -C "$ROOT" archive "$tag" "charts/${chart}" 2> /dev/null | tar -x -C "$src" 2> /dev/null || true
+
+    # some early CDI releases ship no cdi-cr.yaml upstream, so there is nothing
+    # to publish for them — expected, and not worth a line per run
+    if [[ ! -f "${src}/charts/${chart}/Chart.yaml" ]]; then
+      ABSENT=$((ABSENT + 1))
+      continue
+    fi
+
+    # guards against publishing the other family's charts off the wrong tag
+    found=$(yq -r '.version' "${src}/charts/${chart}/Chart.yaml")
+    if [[ "$found" != "$version" ]]; then
+      echo "  skip: ${tag} charts/${chart} is ${found}, expected ${version}" >&2
+      continue
+    fi
+
+    helm package "${src}/charts/${chart}" --destination "$WORKTREE" > /dev/null
+    echo "  + ${chart}-${version}.tgz (${tag})"
+    ADDED+=("${chart}-${version}")
+  done
+done
+
+if [[ $ABSENT -gt 0 ]]; then
+  echo "(${ABSENT} tag/chart pairs have no upstream manifest; nothing to publish for them)"
+fi
+
+if [[ ${#ADDED[@]} -eq 0 ]]; then
+  echo "Nothing to publish: index.yaml covers every chart tag"
+  exit 0
+fi
+
+# rebuild the index over every package on the branch, old and new
+( cd "$WORKTREE" && "${ROOT}/bin/generate-index" . ) > /dev/null
+
+cd "$WORKTREE"
+git add -A
+
+if git diff --cached --quiet; then
+  echo "Nothing to publish: no change to ${BRANCH}"
+  exit 0
+fi
+
+git commit --quiet \
+  -m "chore: publish ${#ADDED[@]} chart package(s)" \
+  -m "$(printf '%s\n' "${ADDED[@]}")"
+
+# the worktree is torn down on exit, so leave the commit reachable. Safe to
+# force: the branch is a publish target and we just based this commit on its tip.
+SHA=$(git rev-parse HEAD)
+git -C "$ROOT" branch --quiet --force "$BRANCH" "$SHA" 2> /dev/null \
+  || echo "note: left local ${BRANCH} alone (checked out elsewhere); commit is ${SHA}" >&2
+
+echo "Done: ${#ADDED[@]} package(s) committed to ${BRANCH} (${SHA:0:7})"
+
+if [[ "$PUSH" == true ]]; then
+  git push --quiet origin "${SHA}:refs/heads/${BRANCH}"
+  echo "Pushed ${BRANCH}"
+else
+  echo "Not pushed. Review with: git show --stat ${SHA}"
+  echo "Then push with:          git push origin ${SHA}:refs/heads/${BRANCH}"
+fi
